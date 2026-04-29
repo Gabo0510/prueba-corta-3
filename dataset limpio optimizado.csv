@@ -1,0 +1,1001 @@
+Transaction ID,Customer ID,Transaction Date,Item,Item ID,Item Code,Category,Price Per Unit,Quantity,Total Spent,Total Valid,Discount Applied,Payment Method,Location
+TXN_9250241,CUST_05,2024-11-17,Item_10_BEV,10,BEV,beverages,18.5,1,18.5,true,true,cash,online
+TXN_2330418,CUST_03,2023-11-24,Item_10_BUT,10,BUT,butchers,18.5,1,18.5,true,false,digital wallet,in-store
+TXN_2109847,CUST_21,2024-12-25,Item_10_CEA,10,CEA,computers and electric accessories,18.5,1,18.5,true,true,digital wallet,in-store
+TXN_7522804,CUST_20,2023-02-19,Item_10_CEA,10,CEA,computers and electric accessories,18.5,1,18.5,true,true,cash,online
+TXN_4678063,CUST_04,2022-04-10,Item_10_CEA,10,CEA,computers and electric accessories,18.5,1,18.5,true,false,credit card,in-store
+TXN_4008428,CUST_07,2024-08-19,Item_10_CEA,10,CEA,computers and electric accessories,18.5,1,18.5,true,true,credit card,online
+TXN_6860798,CUST_17,2024-09-05,Item_10_CEA,10,CEA,computers and electric accessories,18.5,1,18.5,true,false,cash,in-store
+TXN_7277962,CUST_16,2022-02-08,Item_10_CEA,10,CEA,computers and electric accessories,18.5,1,18.5,true,true,cash,in-store
+TXN_9708536,CUST_24,2023-08-28,Item_10_CEA,10,CEA,computers and electric accessories,18.5,1,18.5,true,false,cash,online
+TXN_2477784,CUST_16,2022-04-24,Item_10_EHE,10,EHE,electric household essentials,18.5,1,18.5,true,false,digital wallet,online
+TXN_3639113,CUST_12,2023-04-19,Item_10_EHE,10,EHE,electric household essentials,18.5,1,18.5,true,true,digital wallet,online
+TXN_7898844,CUST_13,2023-09-14,Item_10_EHE,10,EHE,electric household essentials,18.5,1,18.5,true,true,cash,online
+TXN_8461564,CUST_08,2024-08-18,Item_10_EHE,10,EHE,electric household essentials,18.5,1,18.5,true,false,digital wallet,in-store
+TXN_4785966,CUST_09,2022-09-11,Item_10_EHE,10,EHE,electric household essentials,18.5,1,18.5,true,true,digital wallet,in-store
+TXN_5830740,CUST_19,2023-11-20,Item_10_EHE,10,EHE,electric household essentials,18.5,1,18.5,true,false,credit card,online
+TXN_8134584,CUST_09,2024-04-10,Item_10_EHE,10,EHE,electric household essentials,18.5,1,18.5,true,false,cash,online
+TXN_4171929,CUST_03,2024-05-30,Item_10_FOOD,10,FOOD,food,18.5,1,18.5,true,false,credit card,online
+TXN_3552188,CUST_23,2022-08-03,Item_10_FOOD,10,FOOD,food,18.5,1,18.5,true,true,cash,online
+TXN_9534348,CUST_19,2023-09-09,Item_10_FOOD,10,FOOD,food,18.5,1,18.5,true,true,credit card,online
+TXN_3314099,CUST_04,2023-09-30,Item_10_FOOD,10,FOOD,food,18.5,1,18.5,true,false,cash,online
+TXN_9238218,CUST_08,2022-10-14,Item_10_FUR,10,FUR,furniture,18.5,1,18.5,true,false,cash,in-store
+TXN_6721126,CUST_07,2024-11-05,Item_10_PAT,10,PAT,patisserie,18.5,1,18.5,true,false,credit card,in-store
+TXN_4454614,CUST_25,2025-01-13,Item_10_PAT,10,PAT,patisserie,18.5,1,18.5,true,true,credit card,in-store
+TXN_5161441,CUST_15,2023-02-24,Item_10_PAT,10,PAT,patisserie,18.5,1,18.5,true,false,credit card,online
+TXN_2728490,CUST_25,2023-10-31,Item_10_PAT,10,PAT,patisserie,18.5,1,18.5,true,true,credit card,online
+TXN_6959909,CUST_18,2024-03-16,Item_11_BEV,11,BEV,beverages,20,1,20,true,false,digital wallet,online
+TXN_6017693,CUST_14,2022-02-24,Item_11_BEV,11,BEV,beverages,20,1,20,true,true,digital wallet,online
+TXN_2729995,CUST_03,2023-08-15,Item_11_BEV,11,BEV,beverages,20,1,20,true,false,cash,in-store
+TXN_9093222,CUST_02,2022-03-11,Item_11_BUT,11,BUT,butchers,20,1,20,true,true,credit card,online
+TXN_4471644,CUST_25,2023-09-12,Item_11_BUT,11,BUT,butchers,20,1,20,true,true,digital wallet,in-store
+TXN_8061783,CUST_18,2022-07-18,Item_11_BUT,11,BUT,butchers,20,1,20,true,true,credit card,in-store
+TXN_2899427,CUST_14,2023-04-01,Item_11_BUT,11,BUT,butchers,20,1,20,true,false,cash,in-store
+TXN_7534544,CUST_03,2022-08-14,Item_11_BUT,11,BUT,butchers,20,1,20,true,false,digital wallet,online
+TXN_8689868,CUST_18,2024-01-20,Item_11_BUT,11,BUT,butchers,20,1,20,true,false,digital wallet,in-store
+TXN_1721597,CUST_22,2023-04-20,Item_11_CEA,11,CEA,computers and electric accessories,20,1,20,true,false,credit card,online
+TXN_2733243,CUST_01,2022-05-14,Item_11_CEA,11,CEA,computers and electric accessories,20,1,20,true,false,cash,online
+TXN_5200496,CUST_15,2022-05-16,Item_11_CEA,11,CEA,computers and electric accessories,20,1,20,true,false,digital wallet,in-store
+TXN_3513596,CUST_08,2022-06-12,Item_11_CEA,11,CEA,computers and electric accessories,20,1,20,true,false,credit card,online
+TXN_7565362,CUST_18,2024-10-10,Item_11_CEA,11,CEA,computers and electric accessories,20,1,20,true,false,credit card,in-store
+TXN_6973160,CUST_25,2022-11-26,Item_11_CEA,11,CEA,computers and electric accessories,20,1,20,true,false,credit card,online
+TXN_8243756,CUST_15,2023-07-01,Item_11_CEA,11,CEA,computers and electric accessories,20,1,20,true,true,credit card,online
+TXN_9362268,CUST_20,2022-12-23,Item_11_CEA,11,CEA,computers and electric accessories,20,1,20,true,true,credit card,in-store
+TXN_5711730,CUST_05,2023-09-25,Item_11_EHE,11,EHE,electric household essentials,20,1,20,true,true,digital wallet,in-store
+TXN_4734390,CUST_02,2024-08-14,Item_11_EHE,11,EHE,electric household essentials,20,1,20,true,false,digital wallet,online
+TXN_2177659,CUST_14,2024-07-03,Item_11_EHE,11,EHE,electric household essentials,20,1,20,true,true,digital wallet,online
+TXN_2326554,CUST_18,2023-12-25,Item_11_EHE,11,EHE,electric household essentials,20,1,20,true,false,credit card,online
+TXN_8644182,CUST_09,2024-08-03,Item_11_EHE,11,EHE,electric household essentials,20,1,20,true,true,credit card,online
+TXN_4482044,CUST_17,2022-03-14,Item_11_EHE,11,EHE,electric household essentials,20,1,20,true,false,digital wallet,online
+TXN_3647634,CUST_05,2022-08-07,Item_11_FOOD,11,FOOD,food,20,1,20,true,false,credit card,in-store
+TXN_2943718,CUST_24,2023-02-24,Item_11_FOOD,11,FOOD,food,20,1,20,true,false,digital wallet,online
+TXN_6287862,CUST_15,2024-09-07,Item_11_FOOD,11,FOOD,food,20,1,20,true,true,credit card,in-store
+TXN_7757078,CUST_22,2023-02-21,Item_11_FOOD,11,FOOD,food,20,1,20,true,false,digital wallet,online
+TXN_4880074,CUST_05,2023-11-17,Item_11_FUR,11,FUR,furniture,20,1,20,true,true,credit card,online
+TXN_1552772,CUST_06,2024-03-22,Item_11_FUR,11,FUR,furniture,20,1,20,true,false,digital wallet,online
+TXN_8076358,CUST_04,2022-06-11,Item_11_FUR,11,FUR,furniture,20,1,20,true,false,credit card,online
+TXN_6053836,CUST_11,2023-12-12,Item_11_FUR,11,FUR,furniture,20,1,20,true,true,cash,in-store
+TXN_9160094,CUST_15,2022-12-06,Item_11_FUR,11,FUR,furniture,20,1,20,true,false,cash,online
+TXN_9736021,CUST_20,2023-12-27,Item_11_FUR,11,FUR,furniture,20,1,20,true,true,digital wallet,in-store
+TXN_6243391,CUST_19,2024-07-04,Item_11_FUR,11,FUR,furniture,20,1,20,true,true,cash,online
+TXN_4942365,CUST_13,2023-12-29,Item_11_FUR,11,FUR,furniture,20,1,20,true,true,digital wallet,online
+TXN_4142429,CUST_20,2022-12-14,Item_11_FUR,11,FUR,furniture,20,1,20,true,true,digital wallet,online
+TXN_3362535,CUST_21,2024-02-03,Item_11_FUR,11,FUR,furniture,20,1,20,true,true,cash,online
+TXN_3867722,CUST_06,2024-12-02,Item_11_FUR,11,FUR,furniture,20,1,20,true,true,credit card,in-store
+TXN_3761426,CUST_11,2024-12-16,Item_11_FUR,11,FUR,furniture,20,1,20,true,false,credit card,in-store
+TXN_2507911,CUST_25,2023-10-13,Item_11_FUR,11,FUR,furniture,20,1,20,true,false,cash,online
+TXN_7928438,CUST_22,2024-11-03,Item_11_FUR,11,FUR,furniture,20,1,20,true,false,digital wallet,in-store
+TXN_6209236,CUST_14,2023-08-22,Item_11_FUR,11,FUR,furniture,20,1,20,true,false,credit card,in-store
+TXN_5965598,CUST_24,2022-10-18,Item_11_MILK,11,MILK,milk products,20,1,20,true,false,digital wallet,online
+TXN_7072572,CUST_13,2022-01-13,Item_11_MILK,11,MILK,milk products,20,1,20,true,true,cash,in-store
+TXN_3375368,CUST_12,2022-04-08,Item_11_MILK,11,MILK,milk products,20,1,20,true,false,digital wallet,in-store
+TXN_8031867,CUST_10,2022-01-10,Item_11_MILK,11,MILK,milk products,20,1,20,true,true,digital wallet,in-store
+TXN_2447361,CUST_07,2023-04-06,Item_11_MILK,11,MILK,milk products,20,1,20,true,false,cash,in-store
+TXN_4222067,CUST_13,2024-11-28,Item_11_MILK,11,MILK,milk products,20,1,20,true,false,digital wallet,online
+TXN_4347202,CUST_16,2022-07-05,Item_11_MILK,11,MILK,milk products,20,1,20,true,true,credit card,online
+TXN_9280381,CUST_04,2022-08-16,Item_11_MILK,11,MILK,milk products,20,1,20,true,true,digital wallet,online
+TXN_4482538,CUST_10,2023-12-11,Item_11_MILK,11,MILK,milk products,20,1,20,true,false,digital wallet,online
+TXN_9290887,CUST_21,2023-04-13,Item_11_MILK,11,MILK,milk products,20,1,20,true,false,digital wallet,in-store
+TXN_8974501,CUST_24,2023-06-22,Item_11_MILK,11,MILK,milk products,20,1,20,true,false,cash,online
+TXN_5762651,CUST_12,2024-02-12,Item_11_PAT,11,PAT,patisserie,20,1,20,true,false,credit card,online
+TXN_1505429,CUST_12,2022-05-22,Item_11_PAT,11,PAT,patisserie,20,1,20,true,false,credit card,online
+TXN_3508457,CUST_02,2022-04-25,Item_11_PAT,11,PAT,patisserie,20,1,20,true,false,cash,in-store
+TXN_5926927,CUST_24,2025-01-03,Item_11_PAT,11,PAT,patisserie,20,1,20,true,false,credit card,online
+TXN_5625570,CUST_05,2024-07-16,Item_11_PAT,11,PAT,patisserie,20,1,20,true,false,digital wallet,online
+TXN_6008086,CUST_10,2023-10-02,Item_11_PAT,11,PAT,patisserie,20,1,20,true,true,cash,in-store
+TXN_1063113,CUST_14,2024-07-02,Item_11_PAT,11,PAT,patisserie,20,1,20,true,false,digital wallet,in-store
+TXN_8077691,CUST_18,2024-03-13,Item_12_BEV,12,BEV,beverages,21.5,1,21.5,true,false,digital wallet,online
+TXN_9588085,CUST_08,2024-06-23,Item_12_BEV,12,BEV,beverages,21.5,1,21.5,true,false,digital wallet,in-store
+TXN_3623366,CUST_06,2025-01-05,Item_12_BEV,12,BEV,beverages,21.5,1,21.5,true,true,digital wallet,in-store
+TXN_6135201,CUST_22,2023-09-07,Item_12_BEV,12,BEV,beverages,21.5,1,21.5,true,false,cash,online
+TXN_5798363,CUST_13,2024-05-13,Item_12_BEV,12,BEV,beverages,21.5,1,21.5,true,false,cash,in-store
+TXN_6582092,CUST_18,2024-04-09,Item_12_BEV,12,BEV,beverages,21.5,1,21.5,true,true,credit card,online
+TXN_4622617,CUST_17,2022-03-31,Item_12_BEV,12,BEV,beverages,21.5,1,21.5,true,false,cash,in-store
+TXN_7388794,CUST_03,2024-09-06,Item_12_BEV,12,BEV,beverages,21.5,1,21.5,true,false,credit card,in-store
+TXN_3409198,CUST_16,2022-12-20,Item_12_BEV,12,BEV,beverages,21.5,1,21.5,true,false,credit card,in-store
+TXN_3185633,CUST_13,2024-04-13,Item_12_BEV,12,BEV,beverages,21.5,1,21.5,true,false,cash,in-store
+TXN_6942391,CUST_20,2023-02-04,Item_12_BUT,12,BUT,butchers,21.5,1,21.5,true,false,cash,in-store
+TXN_2749140,CUST_14,2022-03-06,Item_12_BUT,12,BUT,butchers,21.5,1,21.5,true,false,digital wallet,in-store
+TXN_8218511,CUST_09,2024-12-06,Item_12_BUT,12,BUT,butchers,21.5,1,21.5,true,false,digital wallet,in-store
+TXN_3759268,CUST_19,2023-09-05,Item_12_BUT,12,BUT,butchers,21.5,1,21.5,true,false,digital wallet,online
+TXN_9957726,CUST_25,2022-06-22,Item_12_BUT,12,BUT,butchers,21.5,1,21.5,true,false,digital wallet,in-store
+TXN_4296698,CUST_02,2024-01-12,Item_12_BUT,12,BUT,butchers,21.5,1,21.5,true,false,credit card,online
+TXN_5155862,CUST_20,2024-11-10,Item_12_BUT,12,BUT,butchers,21.5,1,21.5,true,false,credit card,online
+TXN_6923046,CUST_11,2023-08-22,Item_12_BUT,12,BUT,butchers,21.5,1,21.5,true,false,credit card,online
+TXN_7745477,CUST_02,2023-03-13,Item_12_BUT,12,BUT,butchers,21.5,1,21.5,true,false,digital wallet,in-store
+TXN_1143989,CUST_02,2022-08-30,Item_12_BUT,12,BUT,butchers,21.5,1,21.5,true,false,digital wallet,in-store
+TXN_5674806,CUST_14,2022-09-29,Item_12_BUT,12,BUT,butchers,21.5,1,21.5,true,true,credit card,in-store
+TXN_4053847,CUST_09,2022-05-29,Item_12_CEA,12,CEA,computers and electric accessories,21.5,1,21.5,true,true,credit card,online
+TXN_6407825,CUST_08,2024-11-08,Item_12_CEA,12,CEA,computers and electric accessories,21.5,1,21.5,true,true,digital wallet,in-store
+TXN_1457601,CUST_07,2023-03-19,Item_12_CEA,12,CEA,computers and electric accessories,21.5,1,21.5,true,false,digital wallet,in-store
+TXN_3543865,CUST_09,2023-11-20,Item_12_CEA,12,CEA,computers and electric accessories,21.5,1,21.5,true,false,cash,in-store
+TXN_7348533,CUST_05,2023-03-10,Item_12_CEA,12,CEA,computers and electric accessories,21.5,1,21.5,true,false,cash,online
+TXN_8332750,CUST_12,2022-12-27,Item_12_CEA,12,CEA,computers and electric accessories,21.5,1,21.5,true,true,digital wallet,in-store
+TXN_6403470,CUST_13,2022-06-03,Item_12_CEA,12,CEA,computers and electric accessories,21.5,1,21.5,true,false,cash,in-store
+TXN_5286184,CUST_22,2022-06-28,Item_12_CEA,12,CEA,computers and electric accessories,21.5,1,21.5,true,false,cash,online
+TXN_3919560,CUST_10,2022-07-19,Item_12_CEA,12,CEA,computers and electric accessories,21.5,1,21.5,true,true,cash,in-store
+TXN_8532994,CUST_17,2022-05-04,Item_12_EHE,12,EHE,electric household essentials,21.5,1,21.5,true,true,cash,online
+TXN_7808220,CUST_25,2024-11-03,Item_12_EHE,12,EHE,electric household essentials,21.5,1,21.5,true,false,credit card,online
+TXN_5703601,CUST_20,2022-12-18,Item_12_EHE,12,EHE,electric household essentials,21.5,1,21.5,true,false,digital wallet,online
+TXN_7053696,CUST_18,2024-08-14,Item_12_EHE,12,EHE,electric household essentials,21.5,1,21.5,true,false,digital wallet,in-store
+TXN_3522960,CUST_10,2023-08-01,Item_12_EHE,12,EHE,electric household essentials,21.5,1,21.5,true,true,digital wallet,online
+TXN_7969813,CUST_17,2022-06-16,Item_12_EHE,12,EHE,electric household essentials,21.5,1,21.5,true,true,credit card,in-store
+TXN_7628297,CUST_16,2022-05-19,Item_12_EHE,12,EHE,electric household essentials,21.5,1,21.5,true,false,digital wallet,online
+TXN_9763916,CUST_22,2024-07-26,Item_12_EHE,12,EHE,electric household essentials,21.5,1,21.5,true,false,cash,online
+TXN_1212058,CUST_07,2023-03-18,Item_12_EHE,12,EHE,electric household essentials,21.5,1,21.5,true,true,cash,online
+TXN_2122125,CUST_12,2024-08-24,Item_12_EHE,12,EHE,electric household essentials,21.5,1,21.5,true,false,credit card,online
+TXN_4295681,CUST_01,2022-03-23,Item_12_FOOD,12,FOOD,food,21.5,1,21.5,true,false,digital wallet,in-store
+TXN_8849152,CUST_05,2022-08-15,Item_12_FOOD,12,FOOD,food,21.5,1,21.5,true,true,cash,online
+TXN_5829041,CUST_21,2023-05-11,Item_12_FOOD,12,FOOD,food,21.5,1,21.5,true,false,credit card,online
+TXN_1375347,CUST_03,2025-01-11,Item_12_FOOD,12,FOOD,food,21.5,1,21.5,true,false,credit card,in-store
+TXN_5490508,CUST_08,2023-05-28,Item_12_FOOD,12,FOOD,food,21.5,1,21.5,true,true,cash,online
+TXN_7164174,CUST_21,2022-03-17,Item_12_FOOD,12,FOOD,food,21.5,1,21.5,true,false,digital wallet,online
+TXN_4611340,CUST_21,2023-06-08,Item_12_FUR,12,FUR,furniture,21.5,1,21.5,true,true,cash,in-store
+TXN_5706555,CUST_13,2024-05-06,Item_12_FUR,12,FUR,furniture,21.5,1,21.5,true,true,cash,online
+TXN_3434610,CUST_05,2024-01-06,Item_12_MILK,12,MILK,milk products,21.5,1,21.5,true,true,credit card,in-store
+TXN_3767880,CUST_22,2022-09-24,Item_12_MILK,12,MILK,milk products,21.5,1,21.5,true,false,digital wallet,in-store
+TXN_4002530,CUST_14,2022-05-30,Item_12_MILK,12,MILK,milk products,21.5,1,21.5,true,false,cash,in-store
+TXN_8688377,CUST_25,2024-02-10,Item_12_MILK,12,MILK,milk products,21.5,1,21.5,true,true,credit card,online
+TXN_5197744,CUST_16,2024-05-27,Item_12_PAT,12,PAT,patisserie,21.5,1,21.5,true,false,credit card,in-store
+TXN_6778962,CUST_24,2022-07-16,Item_12_PAT,12,PAT,patisserie,21.5,1,21.5,true,true,cash,online
+TXN_9557968,CUST_14,2023-10-13,Item_12_PAT,12,PAT,patisserie,21.5,1,21.5,true,false,cash,in-store
+TXN_4008120,CUST_08,2022-11-09,Item_12_PAT,12,PAT,patisserie,21.5,1,21.5,true,false,cash,in-store
+TXN_7132270,CUST_09,2022-06-21,Item_12_PAT,12,PAT,patisserie,21.5,1,21.5,true,false,cash,online
+TXN_5487075,CUST_09,2022-08-14,Item_12_PAT,12,PAT,patisserie,21.5,1,21.5,true,false,credit card,online
+TXN_6690069,CUST_22,2022-08-03,Item_12_PAT,12,PAT,patisserie,21.5,1,21.5,true,false,credit card,in-store
+TXN_1913617,CUST_10,2023-12-04,Item_12_PAT,12,PAT,patisserie,21.5,1,21.5,true,false,credit card,online
+TXN_8868134,CUST_20,2022-02-21,Item_13_BEV,13,BEV,beverages,23,1,23,true,true,cash,online
+TXN_7705072,CUST_03,2022-12-08,Item_13_BUT,13,BUT,butchers,23,1,23,true,false,digital wallet,online
+TXN_5215490,CUST_18,2024-09-18,Item_13_BUT,13,BUT,butchers,23,1,23,true,false,digital wallet,in-store
+TXN_3349848,CUST_13,2023-06-08,Item_13_BUT,13,BUT,butchers,23,1,23,true,false,credit card,in-store
+TXN_5732305,CUST_21,2022-02-05,Item_13_BUT,13,BUT,butchers,23,1,23,true,true,credit card,online
+TXN_8648929,CUST_01,2022-08-17,Item_13_BUT,13,BUT,butchers,23,1,23,true,false,credit card,in-store
+TXN_2939458,CUST_03,2023-04-25,Item_13_BUT,13,BUT,butchers,23,1,23,true,false,credit card,in-store
+TXN_5028536,CUST_03,2024-09-21,Item_13_BUT,13,BUT,butchers,23,1,23,true,false,digital wallet,in-store
+TXN_2239968,CUST_01,2023-09-14,Item_13_BUT,13,BUT,butchers,23,1,23,true,false,cash,online
+TXN_7467487,CUST_07,2022-04-04,Item_13_BUT,13,BUT,butchers,23,1,23,true,true,credit card,online
+TXN_4274208,CUST_11,2022-07-31,Item_13_BUT,13,BUT,butchers,23,1,23,true,true,credit card,in-store
+TXN_4169525,CUST_12,2024-10-20,Item_13_CEA,13,CEA,computers and electric accessories,23,1,23,true,false,cash,in-store
+TXN_4923775,CUST_04,2024-08-27,Item_13_CEA,13,CEA,computers and electric accessories,23,1,23,true,false,digital wallet,in-store
+TXN_6280148,CUST_19,2024-07-25,Item_13_CEA,13,CEA,computers and electric accessories,23,1,23,true,true,credit card,online
+TXN_1408851,CUST_20,2024-08-13,Item_13_CEA,13,CEA,computers and electric accessories,23,1,23,true,true,cash,online
+TXN_9760843,CUST_17,2023-12-28,Item_13_CEA,13,CEA,computers and electric accessories,23,1,23,true,false,credit card,in-store
+TXN_4411160,CUST_17,2024-05-29,Item_13_CEA,13,CEA,computers and electric accessories,23,1,23,true,false,cash,in-store
+TXN_4396807,CUST_17,2022-02-07,Item_13_EHE,13,EHE,electric household essentials,23,1,23,true,false,digital wallet,in-store
+TXN_1481798,CUST_21,2023-05-09,Item_13_EHE,13,EHE,electric household essentials,23,1,23,true,false,credit card,online
+TXN_9275757,CUST_19,2024-06-16,Item_13_EHE,13,EHE,electric household essentials,23,1,23,true,true,credit card,in-store
+TXN_8875381,CUST_07,2024-12-14,Item_13_EHE,13,EHE,electric household essentials,23,1,23,true,false,credit card,in-store
+TXN_8397249,CUST_15,2022-10-10,Item_13_EHE,13,EHE,electric household essentials,23,1,23,true,true,cash,in-store
+TXN_2918886,CUST_07,2022-07-11,Item_13_EHE,13,EHE,electric household essentials,23,1,23,true,false,credit card,online
+TXN_4287352,CUST_01,2024-11-03,Item_13_EHE,13,EHE,electric household essentials,23,1,23,true,true,credit card,in-store
+TXN_1511195,CUST_17,2024-09-16,Item_13_FOOD,13,FOOD,food,23,1,23,true,false,cash,online
+TXN_1512841,CUST_15,2023-09-12,Item_13_FOOD,13,FOOD,food,23,1,23,true,false,cash,online
+TXN_4623433,CUST_05,2023-01-25,Item_13_FOOD,13,FOOD,food,23,1,23,true,false,credit card,online
+TXN_7961558,CUST_16,2023-12-21,Item_13_FOOD,13,FOOD,food,23,1,23,true,false,digital wallet,online
+TXN_3170394,CUST_15,2024-08-14,Item_13_FOOD,13,FOOD,food,23,1,23,true,false,digital wallet,online
+TXN_7693498,CUST_07,2024-10-08,Item_13_FOOD,13,FOOD,food,23,1,23,true,false,credit card,in-store
+TXN_2296900,CUST_17,2022-05-05,Item_13_MILK,13,MILK,milk products,23,1,23,true,false,digital wallet,online
+TXN_2628993,CUST_14,2023-09-13,Item_13_MILK,13,MILK,milk products,23,1,23,true,false,credit card,online
+TXN_9077506,CUST_22,2023-07-11,Item_13_MILK,13,MILK,milk products,23,1,23,true,true,credit card,online
+TXN_1634027,CUST_05,2023-02-03,Item_13_MILK,13,MILK,milk products,23,1,23,true,true,digital wallet,online
+TXN_8870473,CUST_17,2023-05-29,Item_13_MILK,13,MILK,milk products,23,1,23,true,false,credit card,in-store
+TXN_2992398,CUST_23,2023-09-13,Item_13_MILK,13,MILK,milk products,23,1,23,true,false,digital wallet,in-store
+TXN_3638356,CUST_08,2022-05-10,Item_13_MILK,13,MILK,milk products,23,1,23,true,false,cash,in-store
+TXN_6711906,CUST_09,2022-01-09,Item_13_MILK,13,MILK,milk products,23,1,23,true,false,cash,in-store
+TXN_6983480,CUST_17,2022-05-12,Item_13_MILK,13,MILK,milk products,23,1,23,true,true,digital wallet,online
+TXN_3944336,CUST_15,2022-08-28,Item_13_MILK,13,MILK,milk products,23,1,23,true,false,credit card,in-store
+TXN_6136306,CUST_02,2023-07-13,Item_13_MILK,13,MILK,milk products,23,1,23,true,false,cash,online
+TXN_9495725,CUST_07,2023-08-13,Item_13_MILK,13,MILK,milk products,23,1,23,true,true,credit card,online
+TXN_1807679,CUST_04,2024-12-15,Item_13_PAT,13,PAT,patisserie,23,1,23,true,false,credit card,in-store
+TXN_1153704,CUST_10,2022-01-02,Item_13_PAT,13,PAT,patisserie,23,1,23,true,false,cash,in-store
+TXN_6893703,CUST_13,2023-09-03,Item_13_PAT,13,PAT,patisserie,23,1,23,true,true,credit card,in-store
+TXN_5848699,CUST_19,2023-10-29,Item_13_PAT,13,PAT,patisserie,23,1,23,true,false,digital wallet,online
+TXN_6983287,CUST_12,2025-01-11,Item_14_BEV,14,BEV,beverages,24.5,1,24.5,true,false,cash,online
+TXN_4501679,CUST_04,2024-05-08,Item_14_BEV,14,BEV,beverages,24.5,1,24.5,true,true,digital wallet,in-store
+TXN_4589284,CUST_07,2022-07-12,Item_14_BEV,14,BEV,beverages,24.5,1,24.5,true,false,credit card,online
+TXN_1509297,CUST_04,2023-07-16,Item_14_BEV,14,BEV,beverages,24.5,1,24.5,true,true,credit card,in-store
+TXN_8927323,CUST_25,2024-01-21,Item_14_BEV,14,BEV,beverages,24.5,1,24.5,true,false,cash,online
+TXN_8030351,CUST_06,2024-06-13,Item_14_BEV,14,BEV,beverages,24.5,1,24.5,true,false,digital wallet,in-store
+TXN_3391475,CUST_10,2024-05-01,Item_14_BEV,14,BEV,beverages,24.5,1,24.5,true,false,digital wallet,in-store
+TXN_4819911,CUST_04,2023-02-02,Item_14_BEV,14,BEV,beverages,24.5,1,24.5,true,false,credit card,online
+TXN_6293757,CUST_18,2022-04-03,Item_14_BEV,14,BEV,beverages,24.5,1,24.5,true,false,cash,in-store
+TXN_9052265,CUST_05,2024-04-25,Item_14_BEV,14,BEV,beverages,24.5,1,24.5,true,true,credit card,in-store
+TXN_2198957,CUST_09,2024-08-24,Item_14_BEV,14,BEV,beverages,24.5,1,24.5,true,false,cash,online
+TXN_2379515,CUST_09,2022-07-04,Item_14_CEA,14,CEA,computers and electric accessories,24.5,1,24.5,true,false,digital wallet,in-store
+TXN_1318784,CUST_19,2024-03-11,Item_14_CEA,14,CEA,computers and electric accessories,24.5,1,24.5,true,true,digital wallet,online
+TXN_9110765,CUST_19,2023-08-14,Item_14_CEA,14,CEA,computers and electric accessories,24.5,1,24.5,true,true,cash,in-store
+TXN_9026093,CUST_21,2024-01-04,Item_14_CEA,14,CEA,computers and electric accessories,24.5,1,24.5,true,true,cash,online
+TXN_2895034,CUST_23,2024-11-08,Item_14_CEA,14,CEA,computers and electric accessories,24.5,1,24.5,true,false,credit card,online
+TXN_6064430,CUST_22,2022-03-04,Item_14_CEA,14,CEA,computers and electric accessories,24.5,1,24.5,true,false,credit card,in-store
+TXN_9180432,CUST_15,2024-01-28,Item_14_FOOD,14,FOOD,food,24.5,1,24.5,true,false,digital wallet,in-store
+TXN_2045418,CUST_14,2023-11-18,Item_14_FOOD,14,FOOD,food,24.5,1,24.5,true,false,credit card,online
+TXN_8180724,CUST_16,2022-09-24,Item_14_FOOD,14,FOOD,food,24.5,1,24.5,true,false,digital wallet,in-store
+TXN_1188617,CUST_04,2024-02-19,Item_14_FOOD,14,FOOD,food,24.5,1,24.5,true,false,credit card,in-store
+TXN_8473783,CUST_13,2024-12-29,Item_14_FOOD,14,FOOD,food,24.5,1,24.5,true,false,cash,online
+TXN_4091872,CUST_10,2023-07-15,Item_14_FOOD,14,FOOD,food,24.5,1,24.5,true,true,digital wallet,online
+TXN_1207822,CUST_03,2023-05-26,Item_14_FOOD,14,FOOD,food,24.5,1,24.5,true,false,cash,online
+TXN_4755286,CUST_18,2022-05-27,Item_14_FOOD,14,FOOD,food,24.5,1,24.5,true,false,cash,online
+TXN_4467718,CUST_04,2022-07-28,Item_14_FOOD,14,FOOD,food,24.5,1,24.5,true,false,cash,in-store
+TXN_9418798,CUST_11,2022-03-07,Item_14_FUR,14,FUR,furniture,24.5,1,24.5,true,false,credit card,online
+TXN_8451329,CUST_20,2024-11-02,Item_14_FUR,14,FUR,furniture,24.5,1,24.5,true,false,credit card,online
+TXN_2077907,CUST_16,2022-06-20,Item_14_FUR,14,FUR,furniture,24.5,1,24.5,true,false,digital wallet,in-store
+TXN_3457164,CUST_05,2024-10-21,Item_14_FUR,14,FUR,furniture,24.5,1,24.5,true,false,cash,in-store
+TXN_3077868,CUST_02,2022-09-22,Item_14_MILK,14,MILK,milk products,24.5,1,24.5,true,false,credit card,in-store
+TXN_8863517,CUST_11,2023-01-21,Item_14_PAT,14,PAT,patisserie,24.5,1,24.5,true,false,cash,online
+TXN_6838499,CUST_10,2022-08-14,Item_14_PAT,14,PAT,patisserie,24.5,1,24.5,true,true,digital wallet,in-store
+TXN_7278878,CUST_11,2023-03-05,Item_14_PAT,14,PAT,patisserie,24.5,1,24.5,true,false,credit card,in-store
+TXN_4269120,CUST_06,2023-02-13,Item_14_PAT,14,PAT,patisserie,24.5,1,24.5,true,true,credit card,in-store
+TXN_9361186,CUST_25,2022-04-11,Item_14_PAT,14,PAT,patisserie,24.5,1,24.5,true,false,digital wallet,in-store
+TXN_9601038,CUST_02,2024-10-29,Item_14_PAT,14,PAT,patisserie,24.5,1,24.5,true,true,credit card,online
+TXN_3634752,CUST_06,2022-07-08,Item_14_PAT,14,PAT,patisserie,24.5,1,24.5,true,false,cash,in-store
+TXN_6357302,CUST_20,2022-09-09,Item_15_BEV,15,BEV,beverages,26,1,26,true,false,credit card,in-store
+TXN_8502497,CUST_18,2022-12-08,Item_15_BEV,15,BEV,beverages,26,1,26,true,false,cash,in-store
+TXN_4695478,CUST_09,2024-06-11,Item_15_BEV,15,BEV,beverages,26,1,26,true,false,credit card,in-store
+TXN_5221018,CUST_11,2022-06-26,Item_15_BUT,15,BUT,butchers,26,1,26,true,false,cash,in-store
+TXN_8838210,CUST_06,2022-12-30,Item_15_BUT,15,BUT,butchers,26,1,26,true,false,credit card,in-store
+TXN_8279471,CUST_23,2023-11-01,Item_15_BUT,15,BUT,butchers,26,1,26,true,false,cash,in-store
+TXN_8944954,CUST_14,2023-10-27,Item_15_BUT,15,BUT,butchers,26,1,26,true,false,cash,online
+TXN_6855605,CUST_07,2024-02-09,Item_15_BUT,15,BUT,butchers,26,1,26,true,false,credit card,online
+TXN_4800149,CUST_01,2023-11-06,Item_15_BUT,15,BUT,butchers,26,1,26,true,false,credit card,in-store
+TXN_5990486,CUST_13,2024-01-29,Item_15_BUT,15,BUT,butchers,26,1,26,true,false,cash,in-store
+TXN_9038879,CUST_16,2022-03-22,Item_15_BUT,15,BUT,butchers,26,1,26,true,true,digital wallet,online
+TXN_3475045,CUST_04,2025-01-13,Item_15_CEA,15,CEA,computers and electric accessories,26,1,26,true,false,cash,online
+TXN_4051562,CUST_11,2023-09-06,Item_15_CEA,15,CEA,computers and electric accessories,26,1,26,true,true,cash,in-store
+TXN_5475205,CUST_08,2024-11-21,Item_15_CEA,15,CEA,computers and electric accessories,26,1,26,true,false,cash,in-store
+TXN_6191176,CUST_16,2024-10-11,Item_15_CEA,15,CEA,computers and electric accessories,26,1,26,true,false,digital wallet,online
+TXN_1619388,CUST_01,2024-05-23,Item_15_CEA,15,CEA,computers and electric accessories,26,1,26,true,false,digital wallet,online
+TXN_3071763,CUST_02,2023-09-07,Item_15_CEA,15,CEA,computers and electric accessories,26,1,26,true,true,credit card,in-store
+TXN_7752590,CUST_06,2024-08-12,Item_15_EHE,15,EHE,electric household essentials,26,1,26,true,true,credit card,in-store
+TXN_1016292,CUST_11,2022-02-12,Item_15_EHE,15,EHE,electric household essentials,26,1,26,true,false,cash,online
+TXN_3431927,CUST_21,2024-01-06,Item_15_EHE,15,EHE,electric household essentials,26,1,26,true,false,credit card,in-store
+TXN_9185495,CUST_13,2022-10-22,Item_15_EHE,15,EHE,electric household essentials,26,1,26,true,true,digital wallet,online
+TXN_4461081,CUST_04,2022-07-31,Item_15_EHE,15,EHE,electric household essentials,26,1,26,true,false,digital wallet,in-store
+TXN_3158395,CUST_25,2023-10-10,Item_15_EHE,15,EHE,electric household essentials,26,1,26,true,false,digital wallet,online
+TXN_1407563,CUST_23,2024-09-12,Item_15_EHE,15,EHE,electric household essentials,26,1,26,true,true,credit card,in-store
+TXN_3106778,CUST_17,2024-09-06,Item_15_FOOD,15,FOOD,food,26,1,26,true,true,credit card,in-store
+TXN_4822783,CUST_12,2024-03-02,Item_15_FUR,15,FUR,furniture,26,1,26,true,true,digital wallet,online
+TXN_5513986,CUST_13,2024-08-08,Item_15_FUR,15,FUR,furniture,26,1,26,true,false,digital wallet,online
+TXN_4777181,CUST_05,2024-11-03,Item_15_FUR,15,FUR,furniture,26,1,26,true,true,credit card,in-store
+TXN_8430438,CUST_18,2025-01-14,Item_15_FUR,15,FUR,furniture,26,1,26,true,true,cash,in-store
+TXN_8572635,CUST_24,2024-05-19,Item_15_FUR,15,FUR,furniture,26,1,26,true,false,digital wallet,online
+TXN_1198384,CUST_12,2024-11-13,Item_15_FUR,15,FUR,furniture,26,1,26,true,false,credit card,online
+TXN_6087808,CUST_06,2022-09-27,Item_15_FUR,15,FUR,furniture,26,1,26,true,true,digital wallet,online
+TXN_8456166,CUST_11,2023-08-08,Item_15_FUR,15,FUR,furniture,26,1,26,true,false,cash,in-store
+TXN_9253735,CUST_23,2023-05-10,Item_15_FUR,15,FUR,furniture,26,1,26,true,false,credit card,in-store
+TXN_8674901,CUST_17,2022-07-02,Item_15_FUR,15,FUR,furniture,26,1,26,true,true,cash,online
+TXN_5206095,CUST_14,2022-08-25,Item_15_MILK,15,MILK,milk products,26,1,26,true,false,credit card,online
+TXN_1818334,CUST_08,2022-01-08,Item_15_MILK,15,MILK,milk products,26,1,26,true,true,credit card,in-store
+TXN_7958601,CUST_08,2022-06-11,Item_15_MILK,15,MILK,milk products,26,1,26,true,true,cash,online
+TXN_6541597,CUST_05,2024-08-12,Item_15_PAT,15,PAT,patisserie,26,1,26,true,false,credit card,online
+TXN_4983622,CUST_11,2024-10-09,Item_15_PAT,15,PAT,patisserie,26,1,26,true,false,credit card,in-store
+TXN_2305142,CUST_03,2024-08-06,Item_15_PAT,15,PAT,patisserie,26,1,26,true,false,cash,online
+TXN_3919198,CUST_24,2022-10-12,Item_15_PAT,15,PAT,patisserie,26,1,26,true,false,cash,in-store
+TXN_3281468,CUST_22,2024-06-23,Item_15_PAT,15,PAT,patisserie,26,1,26,true,false,digital wallet,online
+TXN_9136980,CUST_08,2023-12-12,Item_16_BEV,16,BEV,beverages,27.5,1,27.5,true,false,cash,online
+TXN_1086487,CUST_07,2025-01-05,Item_16_BEV,16,BEV,beverages,27.5,1,27.5,true,false,credit card,in-store
+TXN_9532162,CUST_16,2023-09-23,Item_16_BEV,16,BEV,beverages,27.5,1,27.5,true,false,credit card,in-store
+TXN_1898727,CUST_20,2023-12-21,Item_16_BEV,16,BEV,beverages,27.5,1,27.5,true,false,credit card,in-store
+TXN_9088118,CUST_15,2024-06-05,Item_16_BEV,16,BEV,beverages,27.5,1,27.5,true,true,cash,in-store
+TXN_8754747,CUST_24,2022-07-01,Item_16_BEV,16,BEV,beverages,27.5,1,27.5,true,false,cash,in-store
+TXN_8020971,CUST_02,2022-05-05,Item_16_BEV,16,BEV,beverages,27.5,1,27.5,true,false,cash,in-store
+TXN_2883798,CUST_02,2023-06-10,Item_16_BEV,16,BEV,beverages,27.5,1,27.5,true,false,cash,online
+TXN_4077245,CUST_11,2024-03-13,Item_16_BUT,16,BUT,butchers,27.5,1,27.5,true,true,credit card,in-store
+TXN_7131675,CUST_18,2023-08-29,Item_16_BUT,16,BUT,butchers,27.5,1,27.5,true,false,digital wallet,online
+TXN_6118432,CUST_08,2022-08-25,Item_16_BUT,16,BUT,butchers,27.5,1,27.5,true,false,cash,online
+TXN_1282545,CUST_19,2022-08-17,Item_16_BUT,16,BUT,butchers,27.5,1,27.5,true,false,credit card,online
+TXN_6352458,CUST_01,2022-07-21,Item_16_BUT,16,BUT,butchers,27.5,1,27.5,true,true,credit card,online
+TXN_8832056,CUST_22,2022-10-31,Item_16_BUT,16,BUT,butchers,27.5,1,27.5,true,false,cash,in-store
+TXN_9829192,CUST_21,2023-03-10,Item_16_BUT,16,BUT,butchers,27.5,1,27.5,true,false,credit card,online
+TXN_4444444,CUST_23,2022-11-14,Item_16_CEA,16,CEA,computers and electric accessories,27.5,1,27.5,true,false,credit card,in-store
+TXN_2207845,CUST_02,2022-07-20,Item_16_CEA,16,CEA,computers and electric accessories,27.5,1,27.5,true,false,digital wallet,online
+TXN_7629978,CUST_01,2024-10-16,Item_16_CEA,16,CEA,computers and electric accessories,27.5,1,27.5,true,true,digital wallet,in-store
+TXN_9205887,CUST_20,2024-02-14,Item_16_CEA,16,CEA,computers and electric accessories,27.5,1,27.5,true,false,cash,in-store
+TXN_2662020,CUST_04,2022-11-28,Item_16_EHE,16,EHE,electric household essentials,27.5,1,27.5,true,true,digital wallet,online
+TXN_7232932,CUST_21,2022-04-16,Item_16_EHE,16,EHE,electric household essentials,27.5,1,27.5,true,false,cash,online
+TXN_2764924,CUST_20,2024-03-01,Item_16_EHE,16,EHE,electric household essentials,27.5,1,27.5,true,false,credit card,online
+TXN_1713611,CUST_24,2024-09-14,Item_16_EHE,16,EHE,electric household essentials,27.5,1,27.5,true,true,digital wallet,online
+TXN_9183760,CUST_12,2024-05-04,Item_16_EHE,16,EHE,electric household essentials,27.5,1,27.5,true,false,digital wallet,in-store
+TXN_6109021,CUST_06,2024-11-03,Item_16_EHE,16,EHE,electric household essentials,27.5,1,27.5,true,true,digital wallet,online
+TXN_1311636,CUST_14,2022-02-09,Item_16_FOOD,16,FOOD,food,27.5,1,27.5,true,false,cash,online
+TXN_9728486,CUST_23,2023-04-26,Item_16_FUR,16,FUR,furniture,27.5,1,27.5,true,false,credit card,in-store
+TXN_3145344,CUST_19,2023-07-20,Item_16_MILK,16,MILK,milk products,27.5,1,27.5,true,false,digital wallet,in-store
+TXN_3810083,CUST_14,2022-05-11,Item_16_MILK,16,MILK,milk products,27.5,1,27.5,true,false,credit card,online
+TXN_9976272,CUST_23,2023-08-22,Item_16_MILK,16,MILK,milk products,27.5,1,27.5,true,false,credit card,online
+TXN_8938382,CUST_14,2023-03-06,Item_16_MILK,16,MILK,milk products,27.5,1,27.5,true,false,digital wallet,in-store
+TXN_2851908,CUST_22,2024-01-15,Item_16_MILK,16,MILK,milk products,27.5,1,27.5,true,false,cash,online
+TXN_8215023,CUST_23,2022-12-25,Item_16_MILK,16,MILK,milk products,27.5,1,27.5,true,true,credit card,online
+TXN_5867303,CUST_08,2024-08-27,Item_16_MILK,16,MILK,milk products,27.5,1,27.5,true,true,credit card,online
+TXN_4013276,CUST_22,2023-04-13,Item_16_PAT,16,PAT,patisserie,27.5,1,27.5,true,true,credit card,online
+TXN_8967003,CUST_07,2024-10-29,Item_16_PAT,16,PAT,patisserie,27.5,1,27.5,true,true,credit card,online
+TXN_8930734,CUST_08,2023-04-04,Item_17_BEV,17,BEV,beverages,29,1,29,true,false,digital wallet,online
+TXN_8642140,CUST_01,2022-07-02,Item_17_BEV,17,BEV,beverages,29,1,29,true,false,credit card,online
+TXN_7864933,CUST_24,2022-11-29,Item_17_BEV,17,BEV,beverages,29,1,29,true,true,cash,in-store
+TXN_1257746,CUST_14,2022-09-29,Item_17_BEV,17,BEV,beverages,29,1,29,true,false,credit card,in-store
+TXN_4241845,CUST_07,2024-08-02,Item_17_BEV,17,BEV,beverages,29,1,29,true,false,cash,in-store
+TXN_7903686,CUST_10,2022-03-13,Item_17_BEV,17,BEV,beverages,29,1,29,true,true,digital wallet,online
+TXN_1360187,CUST_08,2023-09-05,Item_17_BEV,17,BEV,beverages,29,1,29,true,false,cash,in-store
+TXN_1166423,CUST_08,2024-08-12,Item_17_BEV,17,BEV,beverages,29,1,29,true,true,cash,online
+TXN_3812949,CUST_17,2023-07-07,Item_17_BEV,17,BEV,beverages,29,1,29,true,true,cash,in-store
+TXN_8192036,CUST_08,2024-05-28,Item_17_BEV,17,BEV,beverages,29,1,29,true,false,cash,in-store
+TXN_6961502,CUST_13,2022-11-09,Item_17_BUT,17,BUT,butchers,29,1,29,true,false,digital wallet,in-store
+TXN_8997863,CUST_20,2024-10-10,Item_17_BUT,17,BUT,butchers,29,1,29,true,true,credit card,online
+TXN_5380552,CUST_05,2023-09-28,Item_17_BUT,17,BUT,butchers,29,1,29,true,false,credit card,in-store
+TXN_8636216,CUST_19,2024-04-14,Item_17_BUT,17,BUT,butchers,29,1,29,true,false,digital wallet,in-store
+TXN_9776249,CUST_09,2023-01-18,Item_17_CEA,17,CEA,computers and electric accessories,29,1,29,true,false,digital wallet,online
+TXN_2587368,CUST_01,2022-01-28,Item_17_CEA,17,CEA,computers and electric accessories,29,1,29,true,true,credit card,online
+TXN_7864253,CUST_08,2023-03-11,Item_17_CEA,17,CEA,computers and electric accessories,29,1,29,true,true,digital wallet,in-store
+TXN_1745446,CUST_02,2022-12-11,Item_17_CEA,17,CEA,computers and electric accessories,29,1,29,true,false,cash,online
+TXN_5948038,CUST_06,2023-04-15,Item_17_CEA,17,CEA,computers and electric accessories,29,1,29,true,false,credit card,online
+TXN_4329433,CUST_06,2024-04-08,Item_17_EHE,17,EHE,electric household essentials,29,1,29,true,false,credit card,in-store
+TXN_1036311,CUST_16,2022-12-22,Item_17_EHE,17,EHE,electric household essentials,29,1,29,true,false,cash,in-store
+TXN_1134786,CUST_18,2023-09-21,Item_17_EHE,17,EHE,electric household essentials,29,1,29,true,false,cash,in-store
+TXN_7560470,CUST_21,2023-08-27,Item_17_EHE,17,EHE,electric household essentials,29,1,29,true,false,cash,in-store
+TXN_9535889,CUST_08,2024-03-20,Item_17_EHE,17,EHE,electric household essentials,29,1,29,true,true,credit card,online
+TXN_5281882,CUST_06,2024-02-18,Item_17_EHE,17,EHE,electric household essentials,29,1,29,true,true,credit card,in-store
+TXN_5092009,CUST_12,2024-08-18,Item_17_EHE,17,EHE,electric household essentials,29,1,29,true,false,digital wallet,online
+TXN_8972051,CUST_10,2024-02-28,Item_17_EHE,17,EHE,electric household essentials,29,1,29,true,true,credit card,in-store
+TXN_6100931,CUST_15,2022-04-28,Item_17_EHE,17,EHE,electric household essentials,29,1,29,true,true,cash,online
+TXN_6324328,CUST_24,2023-10-19,Item_17_FOOD,17,FOOD,food,29,1,29,true,false,cash,online
+TXN_4732306,CUST_05,2024-04-01,Item_17_FOOD,17,FOOD,food,29,1,29,true,true,credit card,in-store
+TXN_1016655,CUST_01,2023-10-22,Item_17_FOOD,17,FOOD,food,29,1,29,true,false,credit card,online
+TXN_2234093,CUST_24,2024-12-16,Item_17_FOOD,17,FOOD,food,29,1,29,true,false,credit card,in-store
+TXN_3256316,CUST_22,2024-07-10,Item_17_FOOD,17,FOOD,food,29,1,29,true,false,cash,online
+TXN_4522149,CUST_14,2022-12-24,Item_17_FOOD,17,FOOD,food,29,1,29,true,false,digital wallet,online
+TXN_9820980,CUST_16,2024-09-20,Item_17_FOOD,17,FOOD,food,29,1,29,true,false,cash,in-store
+TXN_6516845,CUST_07,2022-09-11,Item_17_FOOD,17,FOOD,food,29,1,29,true,true,cash,online
+TXN_7221565,CUST_24,2022-02-13,Item_17_FUR,17,FUR,furniture,29,1,29,true,true,cash,in-store
+TXN_8749911,CUST_14,2023-11-17,Item_17_FUR,17,FUR,furniture,29,1,29,true,true,cash,online
+TXN_5497844,CUST_03,2024-05-08,Item_17_MILK,17,MILK,milk products,29,1,29,true,false,digital wallet,in-store
+TXN_8905031,CUST_22,2023-09-10,Item_17_MILK,17,MILK,milk products,29,1,29,true,true,digital wallet,in-store
+TXN_9889065,CUST_17,2023-09-18,Item_17_MILK,17,MILK,milk products,29,1,29,true,true,credit card,online
+TXN_6755599,CUST_03,2022-04-10,Item_17_MILK,17,MILK,milk products,29,1,29,true,false,credit card,online
+TXN_9270410,CUST_02,2024-04-28,Item_17_MILK,17,MILK,milk products,29,1,29,true,false,digital wallet,online
+TXN_6233472,CUST_13,2023-02-26,Item_17_PAT,17,PAT,patisserie,29,1,29,true,false,cash,online
+TXN_9299802,CUST_03,2023-03-25,Item_17_PAT,17,PAT,patisserie,29,1,29,true,false,cash,online
+TXN_2474922,CUST_17,2022-09-24,Item_17_PAT,17,PAT,patisserie,29,1,29,true,false,digital wallet,online
+TXN_2910590,CUST_09,2023-12-17,Item_17_PAT,17,PAT,patisserie,29,1,29,true,false,credit card,online
+TXN_5859797,CUST_25,2022-05-28,Item_17_PAT,17,PAT,patisserie,29,1,29,true,false,cash,in-store
+TXN_1543853,CUST_13,2022-05-07,Item_17_PAT,17,PAT,patisserie,29,1,29,true,true,cash,in-store
+TXN_4122441,CUST_24,2022-05-14,Item_17_PAT,17,PAT,patisserie,29,1,29,true,false,cash,online
+TXN_3521811,CUST_12,2024-09-07,Item_17_PAT,17,PAT,patisserie,29,1,29,true,false,cash,online
+TXN_6506236,CUST_07,2022-12-25,Item_17_PAT,17,PAT,patisserie,29,1,29,true,false,credit card,online
+TXN_6665991,CUST_08,2024-06-27,Item_17_PAT,17,PAT,patisserie,29,1,29,true,true,cash,online
+TXN_6146488,CUST_12,2023-02-17,Item_18_BEV,18,BEV,beverages,30.5,1,30.5,true,false,credit card,in-store
+TXN_6685805,CUST_23,2023-10-06,Item_18_BEV,18,BEV,beverages,30.5,1,30.5,true,false,digital wallet,online
+TXN_9861733,CUST_08,2022-03-04,Item_18_BEV,18,BEV,beverages,30.5,1,30.5,true,false,credit card,online
+TXN_8147277,CUST_06,2022-12-24,Item_18_BEV,18,BEV,beverages,30.5,1,30.5,true,false,digital wallet,in-store
+TXN_4191425,CUST_25,2024-10-08,Item_18_BEV,18,BEV,beverages,30.5,1,30.5,true,false,digital wallet,in-store
+TXN_3555481,CUST_24,2024-03-09,Item_18_BUT,18,BUT,butchers,30.5,1,30.5,true,false,digital wallet,in-store
+TXN_1814333,CUST_23,2024-07-27,Item_18_BUT,18,BUT,butchers,30.5,1,30.5,true,false,digital wallet,in-store
+TXN_3509178,CUST_18,2024-12-09,Item_18_BUT,18,BUT,butchers,30.5,1,30.5,true,false,digital wallet,online
+TXN_5277679,CUST_20,2023-06-08,Item_18_CEA,18,CEA,computers and electric accessories,30.5,1,30.5,true,false,credit card,in-store
+TXN_1411456,CUST_23,2022-11-30,Item_18_CEA,18,CEA,computers and electric accessories,30.5,1,30.5,true,true,cash,in-store
+TXN_5671863,CUST_10,2022-03-20,Item_18_CEA,18,CEA,computers and electric accessories,30.5,1,30.5,true,false,digital wallet,online
+TXN_2843646,CUST_12,2024-06-26,Item_18_FOOD,18,FOOD,food,30.5,1,30.5,true,false,cash,in-store
+TXN_2021252,CUST_09,2025-01-15,Item_18_FOOD,18,FOOD,food,30.5,1,30.5,true,true,credit card,in-store
+TXN_4663019,CUST_06,2022-11-29,Item_18_FOOD,18,FOOD,food,30.5,1,30.5,true,true,credit card,in-store
+TXN_1245067,CUST_21,2023-08-15,Item_18_FOOD,18,FOOD,food,30.5,1,30.5,true,false,credit card,online
+TXN_5318952,CUST_11,2025-01-12,Item_18_FOOD,18,FOOD,food,30.5,1,30.5,true,false,cash,online
+TXN_3665861,CUST_23,2023-01-30,Item_18_FUR,18,FUR,furniture,30.5,1,30.5,true,false,credit card,online
+TXN_2128361,CUST_08,2023-07-18,Item_18_FUR,18,FUR,furniture,30.5,1,30.5,true,false,cash,in-store
+TXN_4705980,CUST_22,2023-02-14,Item_18_MILK,18,MILK,milk products,30.5,1,30.5,true,false,credit card,online
+TXN_3767932,CUST_09,2022-04-06,Item_18_MILK,18,MILK,milk products,30.5,1,30.5,true,false,credit card,online
+TXN_7603643,CUST_22,2023-09-28,Item_18_MILK,18,MILK,milk products,30.5,1,30.5,true,true,digital wallet,online
+TXN_4806789,CUST_16,2023-08-02,Item_18_MILK,18,MILK,milk products,30.5,1,30.5,true,false,cash,online
+TXN_4893741,CUST_02,2025-01-08,Item_18_PAT,18,PAT,patisserie,30.5,1,30.5,true,true,digital wallet,online
+TXN_2459842,CUST_12,2024-07-29,Item_18_PAT,18,PAT,patisserie,30.5,1,30.5,true,true,digital wallet,in-store
+TXN_8113812,CUST_24,2023-04-19,Item_18_PAT,18,PAT,patisserie,30.5,1,30.5,true,false,credit card,in-store
+TXN_4597899,CUST_07,2024-05-26,Item_19_BEV,19,BEV,beverages,32,1,32,true,true,cash,online
+TXN_2557410,CUST_20,2023-12-21,Item_19_BEV,19,BEV,beverages,32,1,32,true,false,credit card,online
+TXN_8151892,CUST_10,2024-03-16,Item_19_BEV,19,BEV,beverages,32,1,32,true,true,cash,online
+TXN_3759367,CUST_18,2023-05-07,Item_19_BEV,19,BEV,beverages,32,1,32,true,true,digital wallet,in-store
+TXN_4958245,CUST_02,2023-01-05,Item_19_BUT,19,BUT,butchers,32,1,32,true,false,cash,in-store
+TXN_7095887,CUST_06,2024-09-24,Item_19_CEA,19,CEA,computers and electric accessories,32,1,32,true,false,credit card,in-store
+TXN_5460403,CUST_13,2024-12-10,Item_19_CEA,19,CEA,computers and electric accessories,32,1,32,true,true,cash,online
+TXN_4605857,CUST_02,2023-12-21,Item_19_CEA,19,CEA,computers and electric accessories,32,1,32,true,false,cash,in-store
+TXN_4934703,CUST_12,2024-11-25,Item_19_CEA,19,CEA,computers and electric accessories,32,1,32,true,true,cash,online
+TXN_9915974,CUST_24,2024-11-16,Item_19_CEA,19,CEA,computers and electric accessories,32,1,32,true,false,cash,online
+TXN_3595305,CUST_03,2023-04-16,Item_19_CEA,19,CEA,computers and electric accessories,32,1,32,true,true,cash,in-store
+TXN_9752672,CUST_18,2024-09-30,Item_19_CEA,19,CEA,computers and electric accessories,32,1,32,true,false,cash,in-store
+TXN_3131758,CUST_19,2024-03-25,Item_19_CEA,19,CEA,computers and electric accessories,32,1,32,true,false,cash,in-store
+TXN_2418365,CUST_22,2023-07-16,Item_19_CEA,19,CEA,computers and electric accessories,32,1,32,true,false,digital wallet,in-store
+TXN_4318867,CUST_09,2023-07-15,Item_19_CEA,19,CEA,computers and electric accessories,32,1,32,true,true,digital wallet,in-store
+TXN_8600677,CUST_21,2023-08-29,Item_19_CEA,19,CEA,computers and electric accessories,32,1,32,true,true,digital wallet,in-store
+TXN_1174385,CUST_18,2024-03-12,Item_19_CEA,19,CEA,computers and electric accessories,32,1,32,true,true,cash,in-store
+TXN_1266935,CUST_05,2023-10-26,Item_19_CEA,19,CEA,computers and electric accessories,32,1,32,true,false,cash,online
+TXN_3354650,CUST_21,2024-04-10,Item_19_EHE,19,EHE,electric household essentials,32,1,32,true,false,digital wallet,online
+TXN_2682265,CUST_24,2023-08-22,Item_19_EHE,19,EHE,electric household essentials,32,1,32,true,false,cash,in-store
+TXN_8872470,CUST_02,2024-12-18,Item_19_EHE,19,EHE,electric household essentials,32,1,32,true,false,credit card,online
+TXN_8160981,CUST_15,2022-08-18,Item_19_EHE,19,EHE,electric household essentials,32,1,32,true,true,credit card,online
+TXN_5621564,CUST_09,2023-03-04,Item_19_FOOD,19,FOOD,food,32,1,32,true,false,cash,in-store
+TXN_7347689,CUST_23,2022-01-07,Item_19_FOOD,19,FOOD,food,32,1,32,true,false,cash,online
+TXN_4907871,CUST_20,2023-04-26,Item_19_FUR,19,FUR,furniture,32,1,32,true,false,digital wallet,online
+TXN_5903404,CUST_16,2024-08-08,Item_19_FUR,19,FUR,furniture,32,1,32,true,false,digital wallet,in-store
+TXN_9933537,CUST_02,2022-04-13,Item_19_FUR,19,FUR,furniture,32,1,32,true,false,digital wallet,online
+TXN_4288023,CUST_06,2023-05-04,Item_19_FUR,19,FUR,furniture,32,1,32,true,true,cash,in-store
+TXN_6984156,CUST_20,2022-08-19,Item_19_FUR,19,FUR,furniture,32,1,32,true,false,cash,in-store
+TXN_6505976,CUST_16,2023-08-24,Item_19_MILK,19,MILK,milk products,32,1,32,true,true,digital wallet,in-store
+TXN_8402437,CUST_12,2024-08-04,Item_19_MILK,19,MILK,milk products,32,1,32,true,false,credit card,in-store
+TXN_8252271,CUST_15,2023-09-23,Item_19_MILK,19,MILK,milk products,32,1,32,true,true,credit card,online
+TXN_7453758,CUST_06,2022-04-02,Item_19_MILK,19,MILK,milk products,32,1,32,true,false,credit card,online
+TXN_6995379,CUST_11,2024-08-24,Item_19_MILK,19,MILK,milk products,32,1,32,true,false,cash,online
+TXN_5261739,CUST_12,2023-04-05,Item_19_MILK,19,MILK,milk products,32,1,32,true,false,digital wallet,in-store
+TXN_6792337,CUST_11,2022-02-09,Item_19_MILK,19,MILK,milk products,32,1,32,true,false,digital wallet,in-store
+TXN_9272728,CUST_19,2022-06-13,Item_19_MILK,19,MILK,milk products,32,1,32,true,true,cash,in-store
+TXN_9135155,CUST_09,2024-01-07,Item_19_MILK,19,MILK,milk products,32,1,32,true,false,digital wallet,online
+TXN_1137120,CUST_06,2024-10-17,Item_19_MILK,19,MILK,milk products,32,1,32,true,true,credit card,online
+TXN_4910271,CUST_11,2024-02-09,Item_19_MILK,19,MILK,milk products,32,1,32,true,true,cash,online
+TXN_3786853,CUST_20,2024-02-22,Item_19_PAT,19,PAT,patisserie,32,1,32,true,false,digital wallet,in-store
+TXN_1667308,CUST_04,2024-12-26,Item_19_PAT,19,PAT,patisserie,32,1,32,true,true,cash,in-store
+TXN_5687979,CUST_20,2024-05-11,Item_19_PAT,19,PAT,patisserie,32,1,32,true,false,cash,in-store
+TXN_3481766,CUST_05,2024-05-30,Item_1_BEV,1,BEV,beverages,5,1,5,true,true,digital wallet,online
+TXN_6991111,CUST_19,2022-10-02,Item_1_BEV,1,BEV,beverages,5,1,5,true,false,cash,online
+TXN_8139295,CUST_08,2023-07-05,Item_1_BEV,1,BEV,beverages,5,1,5,true,true,credit card,online
+TXN_2006169,CUST_23,2024-09-09,Item_1_BEV,1,BEV,beverages,5,1,5,true,true,digital wallet,online
+TXN_1284168,CUST_01,2023-04-21,Item_1_BEV,1,BEV,beverages,5,1,5,true,true,credit card,in-store
+TXN_2477555,CUST_20,2024-01-01,Item_1_BUT,1,BUT,butchers,5,1,5,true,false,credit card,in-store
+TXN_6229274,CUST_05,2023-11-16,Item_1_BUT,1,BUT,butchers,5,1,5,true,true,cash,in-store
+TXN_2566721,CUST_09,2023-03-10,Item_1_CEA,1,CEA,computers and electric accessories,5,1,5,true,false,cash,online
+TXN_1745928,CUST_17,2024-10-11,Item_1_CEA,1,CEA,computers and electric accessories,5,1,5,true,true,credit card,online
+TXN_8746609,CUST_23,2022-04-12,Item_1_CEA,1,CEA,computers and electric accessories,5,1,5,true,true,cash,online
+TXN_3076458,CUST_11,2024-12-04,Item_1_EHE,1,EHE,electric household essentials,5,1,5,true,false,digital wallet,online
+TXN_5512644,CUST_13,2022-05-30,Item_1_EHE,1,EHE,electric household essentials,5,1,5,true,false,cash,in-store
+TXN_9680847,CUST_23,2024-01-14,Item_1_EHE,1,EHE,electric household essentials,5,1,5,true,true,credit card,in-store
+TXN_5985386,CUST_12,2023-01-03,Item_1_EHE,1,EHE,electric household essentials,5,1,5,true,false,cash,in-store
+TXN_5200141,CUST_23,2022-11-01,Item_1_EHE,1,EHE,electric household essentials,5,1,5,true,false,digital wallet,in-store
+TXN_7781357,CUST_24,2022-03-22,Item_1_EHE,1,EHE,electric household essentials,5,1,5,true,true,digital wallet,online
+TXN_9911488,CUST_25,2024-09-02,Item_1_EHE,1,EHE,electric household essentials,5,1,5,true,false,digital wallet,online
+TXN_9895162,CUST_09,2024-05-18,Item_1_FOOD,1,FOOD,food,5,1,5,true,true,credit card,online
+TXN_6571048,CUST_07,2023-08-31,Item_1_FOOD,1,FOOD,food,5,1,5,true,false,digital wallet,in-store
+TXN_4662227,CUST_11,2023-02-20,Item_1_FOOD,1,FOOD,food,5,1,5,true,false,cash,online
+TXN_9984609,CUST_10,2023-10-02,Item_1_FUR,1,FUR,furniture,5,1,5,true,false,digital wallet,in-store
+TXN_4395212,CUST_15,2023-06-02,Item_1_FUR,1,FUR,furniture,5,1,5,true,false,credit card,online
+TXN_1284960,CUST_01,2024-08-17,Item_1_FUR,1,FUR,furniture,5,1,5,true,true,cash,online
+TXN_5259478,CUST_02,2022-02-27,Item_1_FUR,1,FUR,furniture,5,1,5,true,false,credit card,in-store
+TXN_8504691,CUST_08,2023-12-21,Item_1_MILK,1,MILK,milk products,5,1,5,true,true,credit card,online
+TXN_3217988,CUST_25,2023-04-05,Item_1_MILK,1,MILK,milk products,5,1,5,true,true,digital wallet,online
+TXN_3023847,CUST_12,2022-04-04,Item_1_MILK,1,MILK,milk products,5,1,5,true,true,cash,in-store
+TXN_1456329,CUST_01,2023-12-21,Item_1_MILK,1,MILK,milk products,5,1,5,true,false,credit card,in-store
+TXN_2985304,CUST_19,2022-02-26,Item_1_MILK,1,MILK,milk products,5,1,5,true,true,cash,online
+TXN_8635748,CUST_23,2023-01-22,Item_1_MILK,1,MILK,milk products,5,1,5,true,false,credit card,in-store
+TXN_8786976,CUST_01,2022-04-12,Item_1_MILK,1,MILK,milk products,5,1,5,true,false,credit card,online
+TXN_7350390,CUST_09,2022-06-20,Item_1_MILK,1,MILK,milk products,5,1,5,true,false,credit card,online
+TXN_7662764,CUST_25,2023-08-17,Item_1_MILK,1,MILK,milk products,5,1,5,true,false,digital wallet,online
+TXN_8447557,CUST_15,2024-08-16,Item_1_MILK,1,MILK,milk products,5,1,5,true,false,cash,online
+TXN_5366697,CUST_01,2023-07-25,Item_1_MILK,1,MILK,milk products,5,1,5,true,false,credit card,in-store
+TXN_8240632,CUST_11,2023-10-01,Item_1_MILK,1,MILK,milk products,5,1,5,true,true,cash,in-store
+TXN_9042764,CUST_18,2024-07-14,Item_1_PAT,1,PAT,patisserie,5,1,5,true,true,digital wallet,in-store
+TXN_9216601,CUST_05,2024-08-02,Item_1_PAT,1,PAT,patisserie,5,1,5,true,false,cash,in-store
+TXN_7765690,CUST_25,2024-03-03,Item_1_PAT,1,PAT,patisserie,5,1,5,true,true,cash,online
+TXN_4506079,CUST_05,2023-09-21,Item_1_PAT,1,PAT,patisserie,5,1,5,true,true,credit card,in-store
+TXN_6115982,CUST_25,2023-05-14,Item_1_PAT,1,PAT,patisserie,5,1,5,true,false,cash,online
+TXN_1363255,CUST_23,2023-09-27,Item_1_PAT,1,PAT,patisserie,5,1,5,true,false,credit card,online
+TXN_9314890,CUST_03,2023-02-02,Item_20_BEV,20,BEV,beverages,33.5,1,33.5,true,true,cash,in-store
+TXN_6149882,CUST_09,2023-01-22,Item_20_BEV,20,BEV,beverages,33.5,1,33.5,true,false,credit card,online
+TXN_1382113,CUST_23,2022-03-28,Item_20_BEV,20,BEV,beverages,33.5,1,33.5,true,false,digital wallet,online
+TXN_3297916,CUST_25,2024-06-15,Item_20_BEV,20,BEV,beverages,33.5,1,33.5,true,true,credit card,in-store
+TXN_8611391,CUST_01,2023-03-24,Item_20_BEV,20,BEV,beverages,33.5,1,33.5,true,false,credit card,online
+TXN_8660082,CUST_08,2024-05-18,Item_20_BEV,20,BEV,beverages,33.5,1,33.5,true,true,credit card,in-store
+TXN_3158542,CUST_24,2024-09-24,Item_20_BEV,20,BEV,beverages,33.5,1,33.5,true,true,digital wallet,in-store
+TXN_1134117,CUST_18,2024-12-30,Item_20_BEV,20,BEV,beverages,33.5,1,33.5,true,false,cash,online
+TXN_5592067,CUST_20,2023-02-10,Item_20_BUT,20,BUT,butchers,33.5,1,33.5,true,false,digital wallet,online
+TXN_2854233,CUST_17,2024-07-15,Item_20_BUT,20,BUT,butchers,33.5,1,33.5,true,false,digital wallet,in-store
+TXN_6271401,CUST_03,2023-01-12,Item_20_BUT,20,BUT,butchers,33.5,1,33.5,true,false,credit card,online
+TXN_6720752,CUST_08,2024-04-12,Item_20_BUT,20,BUT,butchers,33.5,1,33.5,true,false,credit card,online
+TXN_7808804,CUST_16,2022-08-21,Item_20_BUT,20,BUT,butchers,33.5,1,33.5,true,false,cash,online
+TXN_7121701,CUST_05,2024-09-10,Item_20_BUT,20,BUT,butchers,33.5,1,33.5,true,false,credit card,online
+TXN_1197350,CUST_22,2024-06-10,Item_20_BUT,20,BUT,butchers,33.5,1,33.5,true,true,digital wallet,in-store
+TXN_8699780,CUST_10,2023-01-14,Item_20_BUT,20,BUT,butchers,33.5,1,33.5,true,false,digital wallet,online
+TXN_5321880,CUST_13,2024-02-25,Item_20_BUT,20,BUT,butchers,33.5,1,33.5,true,false,cash,online
+TXN_9612339,CUST_16,2024-08-08,Item_20_BUT,20,BUT,butchers,33.5,1,33.5,true,false,cash,in-store
+TXN_9813497,CUST_12,2023-04-12,Item_20_BUT,20,BUT,butchers,33.5,1,33.5,true,true,digital wallet,in-store
+TXN_9252945,CUST_24,2023-06-23,Item_20_CEA,20,CEA,computers and electric accessories,33.5,1,33.5,true,false,digital wallet,online
+TXN_9099567,CUST_15,2023-06-14,Item_20_CEA,20,CEA,computers and electric accessories,33.5,1,33.5,true,true,digital wallet,in-store
+TXN_9516413,CUST_01,2025-01-09,Item_20_CEA,20,CEA,computers and electric accessories,33.5,1,33.5,true,true,credit card,online
+TXN_5011602,CUST_11,2024-05-11,Item_20_CEA,20,CEA,computers and electric accessories,33.5,1,33.5,true,false,digital wallet,in-store
+TXN_7980565,CUST_04,2022-05-17,Item_20_CEA,20,CEA,computers and electric accessories,33.5,1,33.5,true,false,digital wallet,online
+TXN_3447649,CUST_24,2024-02-20,Item_20_EHE,20,EHE,electric household essentials,33.5,1,33.5,true,false,credit card,in-store
+TXN_5533070,CUST_12,2023-05-15,Item_20_EHE,20,EHE,electric household essentials,33.5,1,33.5,true,true,digital wallet,online
+TXN_3243252,CUST_25,2024-02-15,Item_20_EHE,20,EHE,electric household essentials,33.5,1,33.5,true,false,credit card,online
+TXN_7110900,CUST_01,2022-10-15,Item_20_EHE,20,EHE,electric household essentials,33.5,1,33.5,true,true,digital wallet,in-store
+TXN_7412723,CUST_09,2022-12-20,Item_20_EHE,20,EHE,electric household essentials,33.5,1,33.5,true,false,digital wallet,in-store
+TXN_2171581,CUST_15,2024-05-31,Item_20_EHE,20,EHE,electric household essentials,33.5,1,33.5,true,false,digital wallet,in-store
+TXN_8225628,CUST_05,2022-08-12,Item_20_EHE,20,EHE,electric household essentials,33.5,1,33.5,true,true,cash,online
+TXN_7906917,CUST_11,2022-01-21,Item_20_EHE,20,EHE,electric household essentials,33.5,1,33.5,true,false,credit card,online
+TXN_8965991,CUST_02,2022-06-16,Item_20_EHE,20,EHE,electric household essentials,33.5,1,33.5,true,false,credit card,online
+TXN_2405836,CUST_05,2024-05-11,Item_20_EHE,20,EHE,electric household essentials,33.5,1,33.5,true,true,cash,in-store
+TXN_1904037,CUST_25,2023-12-25,Item_20_EHE,20,EHE,electric household essentials,33.5,1,33.5,true,true,credit card,online
+TXN_8588500,CUST_17,2024-09-22,Item_20_FOOD,20,FOOD,food,33.5,1,33.5,true,true,digital wallet,online
+TXN_6043884,CUST_24,2024-07-08,Item_20_FOOD,20,FOOD,food,33.5,1,33.5,true,true,cash,in-store
+TXN_8493109,CUST_07,2022-03-21,Item_20_FOOD,20,FOOD,food,33.5,1,33.5,true,true,cash,online
+TXN_2510100,CUST_22,2022-09-04,Item_20_FOOD,20,FOOD,food,33.5,1,33.5,true,true,cash,online
+TXN_9357539,CUST_14,2025-01-08,Item_20_FOOD,20,FOOD,food,33.5,1,33.5,true,false,digital wallet,in-store
+TXN_7658974,CUST_24,2024-12-30,Item_20_FOOD,20,FOOD,food,33.5,1,33.5,true,false,cash,in-store
+TXN_5558575,CUST_14,2023-08-24,Item_20_FOOD,20,FOOD,food,33.5,1,33.5,true,true,credit card,in-store
+TXN_4265335,CUST_05,2023-06-22,Item_20_FOOD,20,FOOD,food,33.5,1,33.5,true,true,cash,online
+TXN_3456742,CUST_22,2023-08-18,Item_20_FOOD,20,FOOD,food,33.5,1,33.5,true,false,cash,in-store
+TXN_5915197,CUST_25,2022-10-16,Item_20_FOOD,20,FOOD,food,33.5,1,33.5,true,false,credit card,in-store
+TXN_5623265,CUST_10,2023-06-05,Item_20_FOOD,20,FOOD,food,33.5,1,33.5,true,false,cash,online
+TXN_9228328,CUST_05,2022-09-29,Item_20_FUR,20,FUR,furniture,33.5,1,33.5,true,false,digital wallet,in-store
+TXN_1459286,CUST_03,2024-11-18,Item_20_FUR,20,FUR,furniture,33.5,1,33.5,true,false,cash,online
+TXN_2840778,CUST_16,2023-04-18,Item_20_FUR,20,FUR,furniture,33.5,1,33.5,true,false,cash,in-store
+TXN_6755240,CUST_12,2024-05-22,Item_20_FUR,20,FUR,furniture,33.5,1,33.5,true,false,digital wallet,in-store
+TXN_7094868,CUST_20,2023-11-07,Item_20_FUR,20,FUR,furniture,33.5,1,33.5,true,true,digital wallet,online
+TXN_1537702,CUST_25,2022-06-05,Item_20_FUR,20,FUR,furniture,33.5,1,33.5,true,true,digital wallet,in-store
+TXN_2598069,CUST_12,2024-01-31,Item_20_FUR,20,FUR,furniture,33.5,1,33.5,true,false,credit card,in-store
+TXN_5844885,CUST_06,2024-11-24,Item_20_FUR,20,FUR,furniture,33.5,1,33.5,true,false,digital wallet,online
+TXN_9255550,CUST_07,2024-09-04,Item_20_MILK,20,MILK,milk products,33.5,1,33.5,true,true,digital wallet,online
+TXN_2832206,CUST_01,2023-07-08,Item_20_MILK,20,MILK,milk products,33.5,1,33.5,true,false,digital wallet,in-store
+TXN_5819222,CUST_14,2022-06-10,Item_20_MILK,20,MILK,milk products,33.5,1,33.5,true,true,credit card,in-store
+TXN_5151400,CUST_10,2024-05-12,Item_20_PAT,20,PAT,patisserie,33.5,1,33.5,true,true,credit card,online
+TXN_7095216,CUST_15,2023-05-24,Item_20_PAT,20,PAT,patisserie,33.5,1,33.5,true,false,digital wallet,in-store
+TXN_4119684,CUST_24,2023-02-26,Item_20_PAT,20,PAT,patisserie,33.5,1,33.5,true,false,cash,online
+TXN_2596637,CUST_15,2023-07-30,Item_20_PAT,20,PAT,patisserie,33.5,1,33.5,true,true,cash,in-store
+TXN_8879912,CUST_15,2024-10-31,Item_20_PAT,20,PAT,patisserie,33.5,1,33.5,true,true,credit card,online
+TXN_9435614,CUST_11,2024-03-03,Item_20_PAT,20,PAT,patisserie,33.5,1,33.5,true,true,credit card,in-store
+TXN_8837653,CUST_14,2024-06-28,Item_20_PAT,20,PAT,patisserie,33.5,1,33.5,true,false,digital wallet,online
+TXN_9069875,CUST_12,2022-05-21,Item_20_PAT,20,PAT,patisserie,33.5,1,33.5,true,false,digital wallet,online
+TXN_2560468,CUST_14,2023-02-26,Item_20_PAT,20,PAT,patisserie,33.5,1,33.5,true,false,credit card,online
+TXN_5228318,CUST_14,2022-03-10,Item_20_PAT,20,PAT,patisserie,33.5,1,33.5,true,false,credit card,online
+TXN_9037115,CUST_06,2024-01-10,Item_20_PAT,20,PAT,patisserie,33.5,1,33.5,true,false,credit card,online
+TXN_5543825,CUST_18,2024-05-17,Item_20_PAT,20,PAT,patisserie,33.5,1,33.5,true,false,cash,in-store
+TXN_8826475,CUST_07,2023-07-02,Item_21_BEV,21,BEV,beverages,35,1,35,true,true,digital wallet,in-store
+TXN_8846811,CUST_21,2022-09-06,Item_21_BUT,21,BUT,butchers,35,1,35,true,false,digital wallet,online
+TXN_3367358,CUST_25,2024-08-25,Item_21_BUT,21,BUT,butchers,35,1,35,true,true,credit card,online
+TXN_2135357,CUST_05,2023-07-21,Item_21_BUT,21,BUT,butchers,35,1,35,true,true,cash,online
+TXN_8261871,CUST_19,2023-06-01,Item_21_BUT,21,BUT,butchers,35,1,35,true,false,digital wallet,in-store
+TXN_7194488,CUST_13,2023-05-13,Item_21_BUT,21,BUT,butchers,35,1,35,true,true,credit card,in-store
+TXN_2079721,CUST_12,2023-12-14,Item_21_BUT,21,BUT,butchers,35,1,35,true,true,digital wallet,in-store
+TXN_7709385,CUST_14,2023-08-03,Item_21_CEA,21,CEA,computers and electric accessories,35,1,35,true,false,credit card,in-store
+TXN_4527650,CUST_23,2022-04-14,Item_21_CEA,21,CEA,computers and electric accessories,35,1,35,true,false,credit card,in-store
+TXN_9444660,CUST_13,2024-05-24,Item_21_EHE,21,EHE,electric household essentials,35,1,35,true,true,digital wallet,online
+TXN_2266891,CUST_09,2023-12-31,Item_21_EHE,21,EHE,electric household essentials,35,1,35,true,true,credit card,in-store
+TXN_5386507,CUST_02,2024-09-02,Item_21_EHE,21,EHE,electric household essentials,35,1,35,true,false,digital wallet,online
+TXN_8866685,CUST_13,2022-08-04,Item_21_EHE,21,EHE,electric household essentials,35,1,35,true,false,digital wallet,online
+TXN_8216096,CUST_25,2025-01-06,Item_21_EHE,21,EHE,electric household essentials,35,1,35,true,false,cash,in-store
+TXN_6563779,CUST_22,2023-07-27,Item_21_FOOD,21,FOOD,food,35,1,35,true,true,credit card,in-store
+TXN_3978068,CUST_10,2023-07-28,Item_21_FOOD,21,FOOD,food,35,1,35,true,true,cash,in-store
+TXN_3036246,CUST_24,2023-04-30,Item_21_FOOD,21,FOOD,food,35,1,35,true,true,cash,online
+TXN_4477071,CUST_20,2023-08-28,Item_21_FUR,21,FUR,furniture,35,1,35,true,false,cash,online
+TXN_7640925,CUST_09,2022-02-15,Item_21_FUR,21,FUR,furniture,35,1,35,true,false,cash,online
+TXN_1102675,CUST_20,2024-11-02,Item_21_FUR,21,FUR,furniture,35,1,35,true,false,cash,online
+TXN_4697638,CUST_15,2023-02-18,Item_21_FUR,21,FUR,furniture,35,1,35,true,false,cash,online
+TXN_3481920,CUST_17,2022-02-02,Item_21_FUR,21,FUR,furniture,35,1,35,true,false,credit card,online
+TXN_6972423,CUST_02,2022-02-03,Item_21_FUR,21,FUR,furniture,35,1,35,true,false,cash,online
+TXN_5566685,CUST_06,2023-12-07,Item_21_MILK,21,MILK,milk products,35,1,35,true,false,cash,in-store
+TXN_1909410,CUST_14,2023-09-06,Item_21_PAT,21,PAT,patisserie,35,1,35,true,false,cash,in-store
+TXN_9539536,CUST_10,2023-04-27,Item_22_BEV,22,BEV,beverages,36.5,1,36.5,true,true,credit card,in-store
+TXN_2460488,CUST_24,2024-05-16,Item_22_BEV,22,BEV,beverages,36.5,1,36.5,true,false,digital wallet,in-store
+TXN_3577627,CUST_25,2024-06-24,Item_22_BEV,22,BEV,beverages,36.5,1,36.5,true,true,digital wallet,in-store
+TXN_6010260,CUST_14,2023-07-21,Item_22_BEV,22,BEV,beverages,36.5,1,36.5,true,true,digital wallet,in-store
+TXN_9074150,CUST_16,2024-02-05,Item_22_BEV,22,BEV,beverages,36.5,1,36.5,true,false,cash,online
+TXN_4276451,CUST_17,2024-05-27,Item_22_BEV,22,BEV,beverages,36.5,1,36.5,true,false,credit card,online
+TXN_7152319,CUST_14,2023-07-28,Item_22_BEV,22,BEV,beverages,36.5,1,36.5,true,true,credit card,online
+TXN_4641713,CUST_22,2023-12-28,Item_22_BEV,22,BEV,beverages,36.5,1,36.5,true,false,credit card,in-store
+TXN_5084402,CUST_12,2024-04-06,Item_22_BUT,22,BUT,butchers,36.5,1,36.5,true,false,cash,in-store
+TXN_3809804,CUST_06,2022-02-11,Item_22_BUT,22,BUT,butchers,36.5,1,36.5,true,true,cash,online
+TXN_7619486,CUST_16,2024-10-23,Item_22_BUT,22,BUT,butchers,36.5,1,36.5,true,false,cash,online
+TXN_9276926,CUST_09,2022-10-25,Item_22_BUT,22,BUT,butchers,36.5,1,36.5,true,true,credit card,in-store
+TXN_9862828,CUST_18,2025-01-03,Item_22_BUT,22,BUT,butchers,36.5,1,36.5,true,false,digital wallet,in-store
+TXN_9045570,CUST_15,2023-05-22,Item_22_BUT,22,BUT,butchers,36.5,1,36.5,true,false,digital wallet,online
+TXN_5985449,CUST_09,2023-08-27,Item_22_BUT,22,BUT,butchers,36.5,1,36.5,true,false,digital wallet,online
+TXN_9735952,CUST_12,2024-01-14,Item_22_BUT,22,BUT,butchers,36.5,1,36.5,true,false,cash,online
+TXN_2817882,CUST_17,2024-06-06,Item_22_BUT,22,BUT,butchers,36.5,1,36.5,true,false,credit card,online
+TXN_5573907,CUST_23,2024-07-22,Item_22_BUT,22,BUT,butchers,36.5,1,36.5,true,false,digital wallet,in-store
+TXN_5402378,CUST_25,2022-01-23,Item_22_BUT,22,BUT,butchers,36.5,1,36.5,true,false,digital wallet,online
+TXN_7848801,CUST_06,2024-04-23,Item_22_BUT,22,BUT,butchers,36.5,1,36.5,true,false,digital wallet,online
+TXN_4339069,CUST_19,2022-07-21,Item_22_BUT,22,BUT,butchers,36.5,1,36.5,true,false,digital wallet,in-store
+TXN_7404296,CUST_16,2022-07-25,Item_22_BUT,22,BUT,butchers,36.5,1,36.5,true,false,digital wallet,in-store
+TXN_8694089,CUST_25,2024-07-22,Item_22_CEA,22,CEA,computers and electric accessories,36.5,1,36.5,true,false,credit card,online
+TXN_7272038,CUST_09,2022-04-27,Item_22_CEA,22,CEA,computers and electric accessories,36.5,1,36.5,true,false,cash,in-store
+TXN_9748731,CUST_08,2024-11-28,Item_22_CEA,22,CEA,computers and electric accessories,36.5,1,36.5,true,false,digital wallet,online
+TXN_4005697,CUST_09,2025-01-15,Item_22_EHE,22,EHE,electric household essentials,36.5,1,36.5,true,true,cash,in-store
+TXN_4334628,CUST_10,2022-10-12,Item_22_EHE,22,EHE,electric household essentials,36.5,1,36.5,true,false,digital wallet,online
+TXN_1310419,CUST_23,2024-10-09,Item_22_FOOD,22,FOOD,food,36.5,1,36.5,true,false,digital wallet,online
+TXN_9952907,CUST_09,2024-10-18,Item_22_FOOD,22,FOOD,food,36.5,1,36.5,true,false,credit card,online
+TXN_3055303,CUST_23,2022-06-30,Item_22_FOOD,22,FOOD,food,36.5,1,36.5,true,true,cash,online
+TXN_8106767,CUST_09,2023-10-02,Item_22_FOOD,22,FOOD,food,36.5,1,36.5,true,false,credit card,in-store
+TXN_9120797,CUST_08,2024-10-25,Item_22_FOOD,22,FOOD,food,36.5,1,36.5,true,true,credit card,in-store
+TXN_4151549,CUST_03,2023-02-17,Item_22_FOOD,22,FOOD,food,36.5,1,36.5,true,false,cash,online
+TXN_8071580,CUST_20,2022-09-03,Item_22_MILK,22,MILK,milk products,36.5,1,36.5,true,false,digital wallet,in-store
+TXN_6820010,CUST_19,2024-09-29,Item_22_MILK,22,MILK,milk products,36.5,1,36.5,true,false,digital wallet,online
+TXN_3442471,CUST_09,2023-05-29,Item_22_MILK,22,MILK,milk products,36.5,1,36.5,true,true,cash,in-store
+TXN_1060721,CUST_24,2022-07-12,Item_22_MILK,22,MILK,milk products,36.5,1,36.5,true,false,digital wallet,online
+TXN_3195860,CUST_17,2022-08-05,Item_22_MILK,22,MILK,milk products,36.5,1,36.5,true,false,cash,online
+TXN_7415381,CUST_20,2024-09-12,Item_22_PAT,22,PAT,patisserie,36.5,1,36.5,true,false,cash,in-store
+TXN_8608354,CUST_08,2024-04-09,Item_22_PAT,22,PAT,patisserie,36.5,1,36.5,true,true,digital wallet,in-store
+TXN_3556254,CUST_04,2022-09-23,Item_22_PAT,22,PAT,patisserie,36.5,1,36.5,true,true,credit card,online
+TXN_6149033,CUST_08,2024-06-17,Item_22_PAT,22,PAT,patisserie,36.5,1,36.5,true,false,cash,in-store
+TXN_9099608,CUST_14,2022-02-23,Item_23_BEV,23,BEV,beverages,38,1,38,true,false,credit card,in-store
+TXN_9723263,CUST_03,2022-06-27,Item_23_BEV,23,BEV,beverages,38,1,38,true,true,digital wallet,in-store
+TXN_8516678,CUST_22,2024-03-30,Item_23_BEV,23,BEV,beverages,38,1,38,true,false,digital wallet,in-store
+TXN_1658095,CUST_15,2022-10-05,Item_23_BEV,23,BEV,beverages,38,1,38,true,false,digital wallet,online
+TXN_6215665,CUST_22,2023-06-13,Item_23_BEV,23,BEV,beverages,38,1,38,true,false,digital wallet,online
+TXN_9777000,CUST_07,2022-07-02,Item_23_BEV,23,BEV,beverages,38,1,38,true,false,cash,online
+TXN_3477269,CUST_16,2023-03-23,Item_23_BEV,23,BEV,beverages,38,1,38,true,false,digital wallet,online
+TXN_7900727,CUST_07,2023-07-03,Item_23_BEV,23,BEV,beverages,38,1,38,true,false,cash,online
+TXN_3157398,CUST_23,2024-12-06,Item_23_BUT,23,BUT,butchers,38,1,38,true,false,credit card,in-store
+TXN_8032133,CUST_03,2024-05-05,Item_23_BUT,23,BUT,butchers,38,1,38,true,true,cash,online
+TXN_5434897,CUST_25,2023-03-21,Item_23_BUT,23,BUT,butchers,38,1,38,true,false,cash,in-store
+TXN_7162597,CUST_08,2022-03-27,Item_23_BUT,23,BUT,butchers,38,1,38,true,false,digital wallet,online
+TXN_2192117,CUST_03,2023-06-01,Item_23_BUT,23,BUT,butchers,38,1,38,true,true,digital wallet,online
+TXN_6730028,CUST_09,2024-05-18,Item_23_BUT,23,BUT,butchers,38,1,38,true,true,digital wallet,in-store
+TXN_4077402,CUST_07,2024-02-09,Item_23_BUT,23,BUT,butchers,38,1,38,true,false,credit card,in-store
+TXN_4654673,CUST_20,2024-09-14,Item_23_BUT,23,BUT,butchers,38,1,38,true,false,cash,in-store
+TXN_6954438,CUST_13,2024-02-08,Item_23_BUT,23,BUT,butchers,38,1,38,true,false,cash,online
+TXN_7026879,CUST_06,2023-02-22,Item_23_CEA,23,CEA,computers and electric accessories,38,1,38,true,true,credit card,online
+TXN_6583535,CUST_24,2023-12-07,Item_23_CEA,23,CEA,computers and electric accessories,38,1,38,true,true,credit card,in-store
+TXN_7819270,CUST_13,2024-09-26,Item_23_CEA,23,CEA,computers and electric accessories,38,1,38,true,false,credit card,in-store
+TXN_7365869,CUST_09,2023-08-19,Item_23_CEA,23,CEA,computers and electric accessories,38,1,38,true,false,cash,online
+TXN_2707271,CUST_20,2022-03-15,Item_23_CEA,23,CEA,computers and electric accessories,38,1,38,true,false,digital wallet,in-store
+TXN_9533237,CUST_23,2024-03-18,Item_23_CEA,23,CEA,computers and electric accessories,38,1,38,true,false,cash,in-store
+TXN_3297253,CUST_15,2023-11-20,Item_23_EHE,23,EHE,electric household essentials,38,1,38,true,false,cash,online
+TXN_9861104,CUST_02,2024-05-01,Item_23_EHE,23,EHE,electric household essentials,38,1,38,true,false,credit card,in-store
+TXN_1144228,CUST_01,2024-11-19,Item_23_EHE,23,EHE,electric household essentials,38,1,38,true,false,cash,online
+TXN_8858265,CUST_14,2024-04-18,Item_23_EHE,23,EHE,electric household essentials,38,1,38,true,false,cash,online
+TXN_8877890,CUST_13,2022-09-08,Item_23_EHE,23,EHE,electric household essentials,38,1,38,true,true,cash,in-store
+TXN_6909418,CUST_08,2024-11-11,Item_23_EHE,23,EHE,electric household essentials,38,1,38,true,true,credit card,in-store
+TXN_1674512,CUST_21,2024-01-04,Item_23_EHE,23,EHE,electric household essentials,38,1,38,true,true,cash,online
+TXN_5822350,CUST_16,2022-03-21,Item_23_EHE,23,EHE,electric household essentials,38,1,38,true,true,cash,in-store
+TXN_3409900,CUST_23,2023-10-08,Item_23_EHE,23,EHE,electric household essentials,38,1,38,true,true,digital wallet,in-store
+TXN_1446635,CUST_01,2023-02-09,Item_23_FUR,23,FUR,furniture,38,1,38,true,true,digital wallet,online
+TXN_3964097,CUST_18,2023-04-17,Item_23_FUR,23,FUR,furniture,38,1,38,true,false,cash,online
+TXN_9271252,CUST_13,2022-04-21,Item_23_FUR,23,FUR,furniture,38,1,38,true,false,cash,in-store
+TXN_1803617,CUST_07,2024-11-15,Item_23_FUR,23,FUR,furniture,38,1,38,true,false,digital wallet,online
+TXN_7075399,CUST_24,2022-07-07,Item_23_FUR,23,FUR,furniture,38,1,38,true,false,digital wallet,in-store
+TXN_3308490,CUST_15,2024-12-11,Item_23_FUR,23,FUR,furniture,38,1,38,true,false,digital wallet,in-store
+TXN_1632041,CUST_02,2022-05-10,Item_23_FUR,23,FUR,furniture,38,1,38,true,true,digital wallet,in-store
+TXN_2848161,CUST_04,2024-10-09,Item_23_FUR,23,FUR,furniture,38,1,38,true,true,cash,in-store
+TXN_4459275,CUST_25,2024-01-23,Item_23_MILK,23,MILK,milk products,38,1,38,true,false,digital wallet,in-store
+TXN_8352203,CUST_24,2022-08-04,Item_23_MILK,23,MILK,milk products,38,1,38,true,false,credit card,in-store
+TXN_7984079,CUST_15,2023-06-09,Item_23_MILK,23,MILK,milk products,38,1,38,true,false,credit card,in-store
+TXN_5333066,CUST_19,2024-06-05,Item_23_MILK,23,MILK,milk products,38,1,38,true,false,digital wallet,online
+TXN_7224484,CUST_22,2022-11-03,Item_23_MILK,23,MILK,milk products,38,1,38,true,true,cash,online
+TXN_3194608,CUST_09,2022-02-10,Item_23_MILK,23,MILK,milk products,38,1,38,true,false,cash,in-store
+TXN_9484621,CUST_04,2022-06-10,Item_23_MILK,23,MILK,milk products,38,1,38,true,false,credit card,online
+TXN_4270988,CUST_13,2023-09-27,Item_23_MILK,23,MILK,milk products,38,1,38,true,true,cash,online
+TXN_1174715,CUST_17,2022-06-09,Item_23_PAT,23,PAT,patisserie,38,1,38,true,false,digital wallet,online
+TXN_9173181,CUST_05,2024-02-07,Item_23_PAT,23,PAT,patisserie,38,1,38,true,false,cash,in-store
+TXN_7250843,CUST_10,2022-06-27,Item_23_PAT,23,PAT,patisserie,38,1,38,true,true,credit card,in-store
+TXN_9824720,CUST_11,2024-05-20,Item_23_PAT,23,PAT,patisserie,38,1,38,true,false,credit card,online
+TXN_8520280,CUST_23,2023-01-25,Item_23_PAT,23,PAT,patisserie,38,1,38,true,true,digital wallet,in-store
+TXN_9882289,CUST_13,2024-03-06,Item_23_PAT,23,PAT,patisserie,38,1,38,true,false,digital wallet,in-store
+TXN_1543500,CUST_20,2022-10-17,Item_23_PAT,23,PAT,patisserie,38,1,38,true,true,credit card,in-store
+TXN_5529772,CUST_12,2024-12-31,Item_23_PAT,23,PAT,patisserie,38,1,38,true,false,credit card,in-store
+TXN_5821430,CUST_01,2022-06-27,Item_23_PAT,23,PAT,patisserie,38,1,38,true,false,cash,online
+TXN_9776378,CUST_16,2023-04-27,Item_24_BEV,24,BEV,beverages,39.5,1,39.5,true,false,cash,in-store
+TXN_8389178,CUST_05,2022-11-13,Item_24_BEV,24,BEV,beverages,39.5,1,39.5,true,false,credit card,online
+TXN_6281965,CUST_19,2022-03-11,Item_24_BEV,24,BEV,beverages,39.5,1,39.5,true,false,digital wallet,in-store
+TXN_7349078,CUST_24,2022-01-14,Item_24_BEV,24,BEV,beverages,39.5,1,39.5,true,false,credit card,online
+TXN_8887696,CUST_10,2023-07-08,Item_24_BUT,24,BUT,butchers,39.5,1,39.5,true,false,cash,in-store
+TXN_8885533,CUST_09,2023-12-12,Item_24_BUT,24,BUT,butchers,39.5,1,39.5,true,false,credit card,online
+TXN_3718315,CUST_15,2023-05-23,Item_24_BUT,24,BUT,butchers,39.5,1,39.5,true,false,cash,online
+TXN_8192943,CUST_22,2024-10-02,Item_24_BUT,24,BUT,butchers,39.5,1,39.5,true,true,credit card,in-store
+TXN_8393818,CUST_13,2023-12-31,Item_24_BUT,24,BUT,butchers,39.5,1,39.5,true,false,digital wallet,online
+TXN_9618826,CUST_05,2024-03-12,Item_24_BUT,24,BUT,butchers,39.5,1,39.5,true,false,digital wallet,in-store
+TXN_9008981,CUST_11,2022-02-09,Item_24_BUT,24,BUT,butchers,39.5,1,39.5,true,true,digital wallet,in-store
+TXN_2409097,CUST_25,2023-01-01,Item_24_EHE,24,EHE,electric household essentials,39.5,1,39.5,true,false,digital wallet,in-store
+TXN_4793830,CUST_13,2023-03-16,Item_24_EHE,24,EHE,electric household essentials,39.5,1,39.5,true,false,cash,online
+TXN_1095513,CUST_03,2022-08-04,Item_24_FOOD,24,FOOD,food,39.5,1,39.5,true,false,credit card,online
+TXN_6842454,CUST_13,2023-08-25,Item_24_FOOD,24,FOOD,food,39.5,1,39.5,true,false,credit card,online
+TXN_4783588,CUST_19,2023-12-31,Item_24_FOOD,24,FOOD,food,39.5,1,39.5,true,true,credit card,in-store
+TXN_1999095,CUST_13,2024-01-12,Item_24_FUR,24,FUR,furniture,39.5,1,39.5,true,false,credit card,online
+TXN_1471597,CUST_16,2023-10-21,Item_24_FUR,24,FUR,furniture,39.5,1,39.5,true,false,cash,online
+TXN_4825724,CUST_01,2024-12-22,Item_24_FUR,24,FUR,furniture,39.5,1,39.5,true,false,digital wallet,in-store
+TXN_7518278,CUST_07,2024-04-11,Item_24_FUR,24,FUR,furniture,39.5,1,39.5,true,false,digital wallet,in-store
+TXN_7437993,CUST_23,2022-07-12,Item_24_FUR,24,FUR,furniture,39.5,1,39.5,true,false,digital wallet,in-store
+TXN_7927513,CUST_19,2022-07-18,Item_24_FUR,24,FUR,furniture,39.5,1,39.5,true,true,digital wallet,in-store
+TXN_3651432,CUST_25,2024-04-13,Item_24_FUR,24,FUR,furniture,39.5,1,39.5,true,true,digital wallet,in-store
+TXN_5823559,CUST_14,2024-01-17,Item_24_FUR,24,FUR,furniture,39.5,1,39.5,true,false,digital wallet,in-store
+TXN_4565043,CUST_09,2023-08-29,Item_24_FUR,24,FUR,furniture,39.5,1,39.5,true,true,credit card,online
+TXN_3422906,CUST_21,2022-02-26,Item_24_FUR,24,FUR,furniture,39.5,1,39.5,true,false,digital wallet,in-store
+TXN_7219103,CUST_14,2023-12-20,Item_24_FUR,24,FUR,furniture,39.5,1,39.5,true,false,digital wallet,in-store
+TXN_7234193,CUST_12,2024-06-05,Item_24_FUR,24,FUR,furniture,39.5,1,39.5,true,false,digital wallet,online
+TXN_9394458,CUST_22,2022-08-18,Item_24_PAT,24,PAT,patisserie,39.5,1,39.5,true,true,cash,online
+TXN_2417956,CUST_18,2022-02-13,Item_24_PAT,24,PAT,patisserie,39.5,1,39.5,true,false,cash,online
+TXN_2110881,CUST_15,2022-05-24,Item_24_PAT,24,PAT,patisserie,39.5,1,39.5,true,false,digital wallet,in-store
+TXN_6743729,CUST_15,2022-03-27,Item_24_PAT,24,PAT,patisserie,39.5,1,39.5,true,false,credit card,in-store
+TXN_9618289,CUST_07,2024-02-20,Item_24_PAT,24,PAT,patisserie,39.5,1,39.5,true,true,digital wallet,online
+TXN_2120609,CUST_01,2024-09-03,Item_24_PAT,24,PAT,patisserie,39.5,1,39.5,true,true,cash,online
+TXN_4984186,CUST_01,2023-07-11,Item_25_BEV,25,BEV,beverages,41,1,41,true,false,digital wallet,online
+TXN_2905292,CUST_21,2023-12-20,Item_25_BEV,25,BEV,beverages,41,1,41,true,false,cash,in-store
+TXN_4743953,CUST_01,2022-04-27,Item_25_BEV,25,BEV,beverages,41,1,41,true,false,digital wallet,online
+TXN_5657102,CUST_19,2024-05-25,Item_25_BEV,25,BEV,beverages,41,1,41,true,false,credit card,in-store
+TXN_7906287,CUST_03,2024-12-29,Item_25_BEV,25,BEV,beverages,41,1,41,true,false,digital wallet,online
+TXN_4512472,CUST_23,2023-06-18,Item_25_BUT,25,BUT,butchers,41,1,41,true,false,cash,online
+TXN_1650989,CUST_19,2024-05-13,Item_25_BUT,25,BUT,butchers,41,1,41,true,false,digital wallet,in-store
+TXN_8583496,CUST_18,2023-10-06,Item_25_BUT,25,BUT,butchers,41,1,41,true,false,credit card,online
+TXN_7569506,CUST_08,2022-11-10,Item_25_BUT,25,BUT,butchers,41,1,41,true,false,digital wallet,online
+TXN_7288545,CUST_22,2022-07-18,Item_25_BUT,25,BUT,butchers,41,1,41,true,false,digital wallet,online
+TXN_6698228,CUST_15,2023-10-03,Item_25_BUT,25,BUT,butchers,41,1,41,true,false,digital wallet,in-store
+TXN_3349701,CUST_02,2024-07-16,Item_25_BUT,25,BUT,butchers,41,1,41,true,false,credit card,in-store
+TXN_1305990,CUST_22,2023-07-29,Item_25_CEA,25,CEA,computers and electric accessories,41,1,41,true,false,credit card,online
+TXN_2940500,CUST_06,2024-11-05,Item_25_CEA,25,CEA,computers and electric accessories,41,1,41,true,false,cash,in-store
+TXN_6780976,CUST_13,2023-03-13,Item_25_CEA,25,CEA,computers and electric accessories,41,1,41,true,true,credit card,in-store
+TXN_5873481,CUST_12,2022-11-26,Item_25_CEA,25,CEA,computers and electric accessories,41,1,41,true,true,cash,in-store
+TXN_6964148,CUST_09,2024-03-15,Item_25_CEA,25,CEA,computers and electric accessories,41,1,41,true,false,cash,online
+TXN_4388498,CUST_05,2023-12-09,Item_25_CEA,25,CEA,computers and electric accessories,41,1,41,true,true,digital wallet,online
+TXN_6260961,CUST_16,2024-10-25,Item_25_EHE,25,EHE,electric household essentials,41,1,41,true,false,cash,in-store
+TXN_3514548,CUST_18,2024-04-05,Item_25_EHE,25,EHE,electric household essentials,41,1,41,true,false,credit card,in-store
+TXN_5849928,CUST_06,2022-01-09,Item_25_EHE,25,EHE,electric household essentials,41,1,41,true,false,cash,in-store
+TXN_9758765,CUST_07,2025-01-02,Item_25_EHE,25,EHE,electric household essentials,41,1,41,true,false,cash,in-store
+TXN_4682990,CUST_07,2024-09-19,Item_25_FOOD,25,FOOD,food,41,1,41,true,false,digital wallet,in-store
+TXN_7243028,CUST_15,2024-03-07,Item_25_FOOD,25,FOOD,food,41,1,41,true,false,credit card,in-store
+TXN_8362668,CUST_14,2022-07-02,Item_25_FOOD,25,FOOD,food,41,1,41,true,false,digital wallet,online
+TXN_7798410,CUST_20,2023-04-02,Item_25_FOOD,25,FOOD,food,41,1,41,true,false,digital wallet,online
+TXN_7152984,CUST_18,2022-01-21,Item_25_FOOD,25,FOOD,food,41,1,41,true,false,digital wallet,online
+TXN_3676096,CUST_03,2023-03-22,Item_25_FOOD,25,FOOD,food,41,1,41,true,false,digital wallet,in-store
+TXN_6471785,CUST_06,2024-01-30,Item_25_FOOD,25,FOOD,food,41,1,41,true,true,digital wallet,online
+TXN_9865472,CUST_24,2023-05-18,Item_25_FUR,25,FUR,furniture,41,1,41,true,true,digital wallet,in-store
+TXN_8885115,CUST_06,2024-01-03,Item_25_FUR,25,FUR,furniture,41,1,41,true,false,cash,in-store
+TXN_8236215,CUST_24,2024-07-13,Item_25_FUR,25,FUR,furniture,41,1,41,true,false,cash,in-store
+TXN_6560278,CUST_12,2025-01-03,Item_25_FUR,25,FUR,furniture,41,1,41,true,false,credit card,online
+TXN_9248541,CUST_16,2024-10-17,Item_25_FUR,25,FUR,furniture,41,1,41,true,true,credit card,online
+TXN_8186546,CUST_14,2023-11-13,Item_25_FUR,25,FUR,furniture,41,1,41,true,true,cash,in-store
+TXN_1847064,CUST_03,2024-01-13,Item_25_FUR,25,FUR,furniture,41,1,41,true,false,digital wallet,online
+TXN_6984733,CUST_16,2023-06-09,Item_25_FUR,25,FUR,furniture,41,1,41,true,false,cash,online
+TXN_5993328,CUST_16,2022-09-02,Item_25_FUR,25,FUR,furniture,41,1,41,true,true,credit card,in-store
+TXN_6977757,CUST_19,2023-12-21,Item_25_FUR,25,FUR,furniture,41,1,41,true,false,digital wallet,in-store
+TXN_8615825,CUST_19,2022-03-20,Item_25_FUR,25,FUR,furniture,41,1,41,true,true,credit card,online
+TXN_7594834,CUST_22,2024-03-16,Item_25_FUR,25,FUR,furniture,41,1,41,true,false,credit card,in-store
+TXN_8774399,CUST_23,2022-01-24,Item_25_FUR,25,FUR,furniture,41,1,41,true,false,credit card,in-store
+TXN_5216018,CUST_08,2022-09-26,Item_25_FUR,25,FUR,furniture,41,1,41,true,false,cash,in-store
+TXN_4759525,CUST_11,2024-11-27,Item_25_FUR,25,FUR,furniture,41,1,41,true,true,digital wallet,in-store
+TXN_9212134,CUST_25,2024-07-14,Item_25_FUR,25,FUR,furniture,41,1,41,true,false,digital wallet,in-store
+TXN_2453156,CUST_21,2022-09-02,Item_25_FUR,25,FUR,furniture,41,1,41,true,false,credit card,online
+TXN_1341677,CUST_18,2024-07-25,Item_25_FUR,25,FUR,furniture,41,1,41,true,false,cash,in-store
+TXN_7263952,CUST_03,2022-04-12,Item_25_FUR,25,FUR,furniture,41,1,41,true,false,credit card,online
+TXN_5217409,CUST_22,2023-12-09,Item_25_MILK,25,MILK,milk products,41,1,41,true,true,cash,in-store
+TXN_4104865,CUST_13,2024-08-24,Item_25_PAT,25,PAT,patisserie,41,1,41,true,false,credit card,in-store
+TXN_6632930,CUST_03,2022-02-17,Item_25_PAT,25,PAT,patisserie,41,1,41,true,false,cash,in-store
+TXN_2494013,CUST_01,2022-10-12,Item_25_PAT,25,PAT,patisserie,41,1,41,true,false,credit card,online
+TXN_7864309,CUST_04,2023-03-22,Item_25_PAT,25,PAT,patisserie,41,1,41,true,true,digital wallet,in-store
+TXN_6981431,CUST_24,2022-03-26,Item_25_PAT,25,PAT,patisserie,41,1,41,true,false,credit card,online
+TXN_7248220,CUST_08,2024-09-05,Item_2_BEV,2,BEV,beverages,6.5,1,6.5,true,true,cash,in-store
+TXN_7137586,CUST_05,2024-08-31,Item_2_BEV,2,BEV,beverages,6.5,1,6.5,true,false,credit card,online
+TXN_2374689,CUST_19,2024-05-21,Item_2_BEV,2,BEV,beverages,6.5,1,6.5,true,false,cash,in-store
+TXN_4255098,CUST_05,2023-08-08,Item_2_BEV,2,BEV,beverages,6.5,1,6.5,true,false,credit card,in-store
+TXN_2977393,CUST_23,2022-06-16,Item_2_BEV,2,BEV,beverages,6.5,1,6.5,true,false,credit card,in-store
+TXN_8741691,CUST_19,2024-05-24,Item_2_BEV,2,BEV,beverages,6.5,1,6.5,true,false,digital wallet,online
+TXN_3913187,CUST_11,2024-04-11,Item_2_BEV,2,BEV,beverages,6.5,1,6.5,true,true,digital wallet,in-store
+TXN_3147709,CUST_04,2025-01-05,Item_2_BUT,2,BUT,butchers,6.5,1,6.5,true,false,credit card,online
+TXN_7291543,CUST_07,2024-07-23,Item_2_BUT,2,BUT,butchers,6.5,1,6.5,true,false,digital wallet,online
+TXN_7949216,CUST_15,2022-02-27,Item_2_BUT,2,BUT,butchers,6.5,1,6.5,true,false,credit card,in-store
+TXN_9860184,CUST_22,2022-04-21,Item_2_BUT,2,BUT,butchers,6.5,1,6.5,true,false,credit card,in-store
+TXN_9158265,CUST_06,2024-08-07,Item_2_BUT,2,BUT,butchers,6.5,1,6.5,true,false,cash,in-store
+TXN_2594009,CUST_21,2023-11-13,Item_2_BUT,2,BUT,butchers,6.5,1,6.5,true,false,digital wallet,in-store
+TXN_7172192,CUST_20,2023-07-03,Item_2_BUT,2,BUT,butchers,6.5,1,6.5,true,true,credit card,in-store
+TXN_4830778,CUST_06,2023-08-31,Item_2_CEA,2,CEA,computers and electric accessories,6.5,1,6.5,true,false,cash,in-store
+TXN_3608682,CUST_24,2024-07-25,Item_2_CEA,2,CEA,computers and electric accessories,6.5,1,6.5,true,true,cash,in-store
+TXN_2524809,CUST_12,2024-02-13,Item_2_CEA,2,CEA,computers and electric accessories,6.5,1,6.5,true,false,cash,in-store
+TXN_4353166,CUST_16,2022-06-21,Item_2_CEA,2,CEA,computers and electric accessories,6.5,1,6.5,true,false,credit card,in-store
+TXN_7989998,CUST_10,2024-07-22,Item_2_CEA,2,CEA,computers and electric accessories,6.5,1,6.5,true,false,digital wallet,online
+TXN_5114872,CUST_10,2024-01-27,Item_2_CEA,2,CEA,computers and electric accessories,6.5,1,6.5,true,false,cash,in-store
+TXN_6824383,CUST_13,2024-10-15,Item_2_CEA,2,CEA,computers and electric accessories,6.5,1,6.5,true,false,credit card,online
+TXN_6817577,CUST_08,2024-03-14,Item_2_CEA,2,CEA,computers and electric accessories,6.5,1,6.5,true,true,credit card,online
+TXN_2034268,CUST_11,2024-11-28,Item_2_CEA,2,CEA,computers and electric accessories,6.5,1,6.5,true,false,cash,online
+TXN_2192262,CUST_24,2024-08-17,Item_2_EHE,2,EHE,electric household essentials,6.5,1,6.5,true,false,cash,online
+TXN_4373603,CUST_08,2022-07-14,Item_2_EHE,2,EHE,electric household essentials,6.5,1,6.5,true,false,digital wallet,in-store
+TXN_7575263,CUST_22,2024-02-25,Item_2_EHE,2,EHE,electric household essentials,6.5,1,6.5,true,true,digital wallet,in-store
+TXN_9799570,CUST_24,2022-02-05,Item_2_FOOD,2,FOOD,food,6.5,1,6.5,true,false,credit card,online
+TXN_5962064,CUST_21,2022-11-08,Item_2_FOOD,2,FOOD,food,6.5,1,6.5,true,false,digital wallet,in-store
+TXN_1876426,CUST_09,2022-05-27,Item_2_FUR,2,FUR,furniture,6.5,1,6.5,true,true,cash,online
+TXN_8170521,CUST_09,2024-02-19,Item_2_FUR,2,FUR,furniture,6.5,1,6.5,true,true,digital wallet,in-store
+TXN_5725550,CUST_18,2024-11-17,Item_2_FUR,2,FUR,furniture,6.5,1,6.5,true,false,credit card,in-store
+TXN_6159011,CUST_21,2022-07-20,Item_2_FUR,2,FUR,furniture,6.5,1,6.5,true,false,digital wallet,online
+TXN_1384868,CUST_10,2023-09-27,Item_2_FUR,2,FUR,furniture,6.5,1,6.5,true,true,credit card,in-store
+TXN_4477147,CUST_20,2022-04-28,Item_2_FUR,2,FUR,furniture,6.5,1,6.5,true,true,cash,in-store
+TXN_4126221,CUST_03,2023-07-03,Item_2_FUR,2,FUR,furniture,6.5,1,6.5,true,false,cash,online
+TXN_9025071,CUST_09,2024-09-13,Item_2_FUR,2,FUR,furniture,6.5,1,6.5,true,false,digital wallet,online
+TXN_9850952,CUST_06,2023-09-14,Item_2_FUR,2,FUR,furniture,6.5,1,6.5,true,true,digital wallet,in-store
+TXN_6170543,CUST_08,2024-11-13,Item_2_FUR,2,FUR,furniture,6.5,1,6.5,true,true,credit card,in-store
+TXN_8759839,CUST_10,2024-06-03,Item_2_MILK,2,MILK,milk products,6.5,1,6.5,true,false,digital wallet,online
+TXN_9131959,CUST_01,2022-01-11,Item_2_MILK,2,MILK,milk products,6.5,1,6.5,true,false,credit card,online
+TXN_3755291,CUST_09,2022-11-15,Item_2_MILK,2,MILK,milk products,6.5,1,6.5,true,false,cash,online
+TXN_7622488,CUST_13,2022-02-09,Item_2_MILK,2,MILK,milk products,6.5,1,6.5,true,false,credit card,in-store
+TXN_9762598,CUST_15,2024-09-08,Item_2_MILK,2,MILK,milk products,6.5,1,6.5,true,false,cash,online
+TXN_3463769,CUST_02,2024-11-01,Item_2_MILK,2,MILK,milk products,6.5,1,6.5,true,false,digital wallet,online
+TXN_2688839,CUST_05,2022-02-19,Item_2_PAT,2,PAT,patisserie,6.5,1,6.5,true,true,cash,online
+TXN_3023874,CUST_03,2024-04-24,Item_2_PAT,2,PAT,patisserie,6.5,1,6.5,true,true,digital wallet,in-store
+TXN_4167564,CUST_19,2024-02-26,Item_2_PAT,2,PAT,patisserie,6.5,1,6.5,true,true,credit card,in-store
+TXN_5777361,CUST_11,2024-03-18,Item_2_PAT,2,PAT,patisserie,6.5,1,6.5,true,false,digital wallet,online
+TXN_2356756,CUST_04,2022-07-02,Item_3_BEV,3,BEV,beverages,8,1,8,true,false,digital wallet,online
+TXN_8385569,CUST_11,2023-04-13,Item_3_BEV,3,BEV,beverages,8,1,8,true,false,digital wallet,online
+TXN_1189082,CUST_23,2022-06-03,Item_3_BEV,3,BEV,beverages,8,1,8,true,false,credit card,in-store
+TXN_6469412,CUST_15,2023-04-04,Item_3_BEV,3,BEV,beverages,8,1,8,true,true,digital wallet,in-store
+TXN_2279728,CUST_07,2024-11-12,Item_3_BEV,3,BEV,beverages,8,1,8,true,true,cash,in-store
+TXN_4972248,CUST_03,2023-01-09,Item_3_BEV,3,BEV,beverages,8,1,8,true,false,cash,in-store
+TXN_8527621,CUST_11,2023-04-06,Item_3_BEV,3,BEV,beverages,8,1,8,true,false,credit card,online
+TXN_5550602,CUST_08,2023-08-26,Item_3_BEV,3,BEV,beverages,8,1,8,true,false,credit card,online
+TXN_2920931,CUST_15,2022-08-18,Item_3_BUT,3,BUT,butchers,8,1,8,true,true,cash,in-store
+TXN_6619258,CUST_21,2023-12-27,Item_3_BUT,3,BUT,butchers,8,1,8,true,true,credit card,online
+TXN_3707187,CUST_04,2022-06-10,Item_3_BUT,3,BUT,butchers,8,1,8,true,false,credit card,in-store
+TXN_4856537,CUST_07,2022-05-17,Item_3_BUT,3,BUT,butchers,8,1,8,true,true,cash,in-store
+TXN_8390560,CUST_24,2023-01-15,Item_3_BUT,3,BUT,butchers,8,1,8,true,false,digital wallet,in-store
+TXN_7938026,CUST_13,2023-02-18,Item_3_BUT,3,BUT,butchers,8,1,8,true,false,digital wallet,in-store
+TXN_1900392,CUST_17,2023-02-07,Item_3_EHE,3,EHE,electric household essentials,8,1,8,true,true,credit card,in-store
+TXN_1821104,CUST_22,2024-06-08,Item_3_FOOD,3,FOOD,food,8,1,8,true,true,credit card,in-store
+TXN_1311744,CUST_24,2022-06-22,Item_3_FOOD,3,FOOD,food,8,1,8,true,false,digital wallet,online
+TXN_4116590,CUST_11,2022-04-24,Item_3_FOOD,3,FOOD,food,8,1,8,true,true,cash,in-store
+TXN_4740738,CUST_25,2022-04-19,Item_3_FOOD,3,FOOD,food,8,1,8,true,false,digital wallet,in-store
+TXN_2823534,CUST_06,2024-03-28,Item_3_FOOD,3,FOOD,food,8,1,8,true,false,digital wallet,in-store
+TXN_6271059,CUST_10,2024-03-17,Item_3_FUR,3,FUR,furniture,8,1,8,true,false,digital wallet,online
+TXN_5355489,CUST_25,2024-01-23,Item_3_FUR,3,FUR,furniture,8,1,8,true,true,digital wallet,online
+TXN_6766304,CUST_03,2023-10-08,Item_3_MILK,3,MILK,milk products,8,1,8,true,false,cash,in-store
+TXN_9810114,CUST_09,2023-08-14,Item_3_MILK,3,MILK,milk products,8,1,8,true,false,cash,online
+TXN_4562594,CUST_19,2023-12-15,Item_3_MILK,3,MILK,milk products,8,1,8,true,true,credit card,in-store
+TXN_1794604,CUST_16,2023-07-03,Item_3_MILK,3,MILK,milk products,8,1,8,true,false,digital wallet,in-store
+TXN_8231669,CUST_20,2024-08-26,Item_3_MILK,3,MILK,milk products,8,1,8,true,true,credit card,online
+TXN_5917033,CUST_23,2022-01-14,Item_3_MILK,3,MILK,milk products,8,1,8,true,true,credit card,in-store
+TXN_2206834,CUST_25,2022-01-07,Item_3_MILK,3,MILK,milk products,8,1,8,true,true,credit card,in-store
+TXN_5307105,CUST_21,2024-07-14,Item_3_MILK,3,MILK,milk products,8,1,8,true,true,cash,in-store
+TXN_6076046,CUST_18,2024-01-25,Item_3_MILK,3,MILK,milk products,8,1,8,true,true,cash,online
+TXN_4777165,CUST_08,2022-06-01,Item_3_MILK,3,MILK,milk products,8,1,8,true,true,cash,in-store
+TXN_5069695,CUST_01,2024-11-21,Item_3_MILK,3,MILK,milk products,8,1,8,true,false,cash,in-store
+TXN_6089183,CUST_09,2024-12-31,Item_3_PAT,3,PAT,patisserie,8,1,8,true,false,cash,online
+TXN_9708800,CUST_03,2022-03-18,Item_3_PAT,3,PAT,patisserie,8,1,8,true,false,credit card,online
+TXN_9862117,CUST_20,2022-05-29,Item_3_PAT,3,PAT,patisserie,8,1,8,true,false,credit card,online
+TXN_5368211,CUST_25,2024-08-01,Item_3_PAT,3,PAT,patisserie,8,1,8,true,false,cash,in-store
+TXN_7093524,CUST_13,2023-10-23,Item_3_PAT,3,PAT,patisserie,8,1,8,true,true,digital wallet,in-store
+TXN_5682458,CUST_20,2024-05-08,Item_4_BEV,4,BEV,beverages,9.5,1,9.5,true,false,credit card,in-store
+TXN_5017412,CUST_07,2024-06-05,Item_4_BEV,4,BEV,beverages,9.5,1,9.5,true,false,cash,in-store
+TXN_1822926,CUST_25,2022-03-25,Item_4_BEV,4,BEV,beverages,9.5,1,9.5,true,true,credit card,online
+TXN_1683620,CUST_19,2022-12-04,Item_4_BEV,4,BEV,beverages,9.5,1,9.5,true,false,cash,online
+TXN_3297560,CUST_03,2025-01-02,Item_4_BEV,4,BEV,beverages,9.5,1,9.5,true,false,cash,in-store
+TXN_8314850,CUST_06,2023-05-20,Item_4_BUT,4,BUT,butchers,9.5,1,9.5,true,true,digital wallet,online
+TXN_2206258,CUST_14,2022-07-08,Item_4_BUT,4,BUT,butchers,9.5,1,9.5,true,false,digital wallet,online
+TXN_6500682,CUST_19,2022-03-20,Item_4_BUT,4,BUT,butchers,9.5,1,9.5,true,true,digital wallet,online
+TXN_5870039,CUST_08,2022-03-28,Item_4_BUT,4,BUT,butchers,9.5,1,9.5,true,true,credit card,online
+TXN_6569285,CUST_24,2022-02-21,Item_4_BUT,4,BUT,butchers,9.5,1,9.5,true,false,digital wallet,online
+TXN_5336983,CUST_10,2024-03-22,Item_4_CEA,4,CEA,computers and electric accessories,9.5,1,9.5,true,false,credit card,online
+TXN_5999343,CUST_19,2022-07-17,Item_4_EHE,4,EHE,electric household essentials,9.5,1,9.5,true,false,digital wallet,in-store
+TXN_6474195,CUST_16,2024-07-16,Item_4_EHE,4,EHE,electric household essentials,9.5,1,9.5,true,false,digital wallet,online
+TXN_2995848,CUST_21,2022-06-25,Item_4_EHE,4,EHE,electric household essentials,9.5,1,9.5,true,false,cash,in-store
+TXN_9153686,CUST_04,2024-04-14,Item_4_EHE,4,EHE,electric household essentials,9.5,1,9.5,true,true,cash,online
+TXN_3070264,CUST_18,2024-11-27,Item_4_EHE,4,EHE,electric household essentials,9.5,1,9.5,true,true,digital wallet,online
+TXN_1695036,CUST_02,2024-08-18,Item_4_EHE,4,EHE,electric household essentials,9.5,1,9.5,true,false,digital wallet,in-store
+TXN_5849869,CUST_02,2022-08-27,Item_4_EHE,4,EHE,electric household essentials,9.5,1,9.5,true,false,credit card,in-store
+TXN_4166938,CUST_08,2022-03-13,Item_4_FOOD,4,FOOD,food,9.5,1,9.5,true,false,digital wallet,in-store
+TXN_3772788,CUST_04,2024-06-11,Item_4_FOOD,4,FOOD,food,9.5,1,9.5,true,false,cash,in-store
+TXN_3333833,CUST_04,2024-08-08,Item_4_FOOD,4,FOOD,food,9.5,1,9.5,true,false,digital wallet,in-store
+TXN_9009459,CUST_17,2023-06-10,Item_4_FOOD,4,FOOD,food,9.5,1,9.5,true,false,digital wallet,in-store
+TXN_7561371,CUST_12,2024-10-26,Item_4_FOOD,4,FOOD,food,9.5,1,9.5,true,false,credit card,online
+TXN_1632221,CUST_18,2022-09-04,Item_4_FUR,4,FUR,furniture,9.5,1,9.5,true,true,credit card,online
+TXN_5451304,CUST_14,2022-07-21,Item_4_FUR,4,FUR,furniture,9.5,1,9.5,true,false,digital wallet,online
+TXN_9677353,CUST_13,2023-02-05,Item_4_FUR,4,FUR,furniture,9.5,1,9.5,true,false,credit card,in-store
+TXN_2343171,CUST_03,2022-10-18,Item_4_FUR,4,FUR,furniture,9.5,1,9.5,true,false,cash,in-store
+TXN_8963699,CUST_04,2023-12-19,Item_4_FUR,4,FUR,furniture,9.5,1,9.5,true,true,cash,in-store
+TXN_4183289,CUST_12,2022-11-22,Item_4_MILK,4,MILK,milk products,9.5,1,9.5,true,true,credit card,in-store
+TXN_4308632,CUST_15,2022-10-14,Item_4_MILK,4,MILK,milk products,9.5,1,9.5,true,true,digital wallet,online
+TXN_2951334,CUST_11,2024-12-03,Item_4_MILK,4,MILK,milk products,9.5,1,9.5,true,true,cash,in-store
+TXN_1750091,CUST_01,2023-06-19,Item_4_MILK,4,MILK,milk products,9.5,1,9.5,true,true,credit card,in-store
+TXN_3689994,CUST_23,2022-07-23,Item_4_MILK,4,MILK,milk products,9.5,1,9.5,true,false,digital wallet,in-store
+TXN_8059116,CUST_25,2022-02-18,Item_4_MILK,4,MILK,milk products,9.5,1,9.5,true,false,digital wallet,online
+TXN_2755139,CUST_21,2023-12-19,Item_4_MILK,4,MILK,milk products,9.5,1,9.5,true,false,digital wallet,online
+TXN_5846086,CUST_18,2022-04-15,Item_4_PAT,4,PAT,patisserie,9.5,1,9.5,true,false,credit card,online
+TXN_7928826,CUST_12,2025-01-08,Item_4_PAT,4,PAT,patisserie,9.5,1,9.5,true,false,digital wallet,in-store
+TXN_2983797,CUST_22,2022-05-19,Item_4_PAT,4,PAT,patisserie,9.5,1,9.5,true,false,credit card,online
+TXN_9876893,CUST_02,2022-12-29,Item_4_PAT,4,PAT,patisserie,9.5,1,9.5,true,false,credit card,in-store
+TXN_7539741,CUST_06,2024-10-17,Item_4_PAT,4,PAT,patisserie,9.5,1,9.5,true,true,digital wallet,in-store
+TXN_1411096,CUST_07,2024-06-14,Item_4_PAT,4,PAT,patisserie,9.5,1,9.5,true,false,digital wallet,online
+TXN_1047304,CUST_08,2023-10-25,Item_5_BEV,5,BEV,beverages,11,1,11,true,false,cash,in-store
+TXN_9780053,CUST_20,2023-06-25,Item_5_BUT,5,BUT,butchers,11,1,11,true,false,digital wallet,online
+TXN_8170834,CUST_12,2022-07-09,Item_5_BUT,5,BUT,butchers,11,1,11,true,false,cash,in-store
+TXN_5508625,CUST_06,2024-12-13,Item_5_BUT,5,BUT,butchers,11,1,11,true,false,cash,in-store
+TXN_1331679,CUST_20,2022-11-17,Item_5_BUT,5,BUT,butchers,11,1,11,true,true,cash,in-store
+TXN_1630063,CUST_02,2024-04-15,Item_5_BUT,5,BUT,butchers,11,1,11,true,false,digital wallet,in-store
+TXN_3422782,CUST_24,2022-07-18,Item_5_CEA,5,CEA,computers and electric accessories,11,1,11,true,true,cash,in-store
+TXN_2718872,CUST_17,2023-08-05,Item_5_CEA,5,CEA,computers and electric accessories,11,1,11,true,false,digital wallet,in-store
+TXN_2540564,CUST_24,2023-08-18,Item_5_CEA,5,CEA,computers and electric accessories,11,1,11,true,false,cash,online
+TXN_6660227,CUST_25,2022-04-18,Item_5_CEA,5,CEA,computers and electric accessories,11,1,11,true,false,credit card,in-store
+TXN_7080216,CUST_16,2023-07-18,Item_5_CEA,5,CEA,computers and electric accessories,11,1,11,true,false,credit card,online
+TXN_3282375,CUST_05,2023-05-16,Item_5_CEA,5,CEA,computers and electric accessories,11,1,11,true,false,credit card,online
+TXN_6856074,CUST_10,2024-05-13,Item_5_CEA,5,CEA,computers and electric accessories,11,1,11,true,false,digital wallet,online
+TXN_2100964,CUST_23,2022-09-12,Item_5_CEA,5,CEA,computers and electric accessories,11,1,11,true,false,digital wallet,online
+TXN_9907089,CUST_21,2024-09-27,Item_5_CEA,5,CEA,computers and electric accessories,11,1,11,true,false,credit card,online
+TXN_7909783,CUST_12,2023-12-17,Item_5_CEA,5,CEA,computers and electric accessories,11,1,11,true,true,credit card,online
+TXN_5017877,CUST_02,2023-01-21,Item_5_EHE,5,EHE,electric household essentials,11,1,11,true,true,cash,online
+TXN_6390873,CUST_07,2023-12-03,Item_5_EHE,5,EHE,electric household essentials,11,1,11,true,false,digital wallet,in-store
+TXN_3581663,CUST_20,2024-12-29,Item_5_EHE,5,EHE,electric household essentials,11,1,11,true,false,cash,online
+TXN_8623799,CUST_24,2024-04-24,Item_5_EHE,5,EHE,electric household essentials,11,1,11,true,false,cash,online
+TXN_3504901,CUST_01,2022-12-06,Item_5_EHE,5,EHE,electric household essentials,11,1,11,true,false,digital wallet,in-store
+TXN_7119158,CUST_13,2023-01-13,Item_5_EHE,5,EHE,electric household essentials,11,1,11,true,false,cash,in-store
+TXN_3108828,CUST_01,2024-09-29,Item_5_FOOD,5,FOOD,food,11,1,11,true,false,cash,in-store
+TXN_8814811,CUST_14,2024-05-31,Item_5_FOOD,5,FOOD,food,11,1,11,true,false,cash,in-store
+TXN_5276329,CUST_09,2023-12-18,Item_5_FOOD,5,FOOD,food,11,1,11,true,false,cash,online
+TXN_7956361,CUST_13,2024-09-30,Item_5_FOOD,5,FOOD,food,11,1,11,true,false,credit card,in-store
+TXN_4559367,CUST_06,2022-04-15,Item_5_FOOD,5,FOOD,food,11,1,11,true,true,digital wallet,in-store
+TXN_1606266,CUST_23,2023-10-16,Item_5_FOOD,5,FOOD,food,11,1,11,true,true,cash,in-store
+TXN_4639911,CUST_20,2024-11-29,Item_5_FOOD,5,FOOD,food,11,1,11,true,false,digital wallet,in-store
+TXN_9034288,CUST_01,2022-04-09,Item_5_FUR,5,FUR,furniture,11,1,11,true,false,digital wallet,online
+TXN_3352471,CUST_20,2024-07-01,Item_5_FUR,5,FUR,furniture,11,1,11,true,true,cash,in-store
+TXN_6006069,CUST_20,2022-01-29,Item_5_FUR,5,FUR,furniture,11,1,11,true,false,digital wallet,in-store
+TXN_7060106,CUST_04,2024-05-07,Item_5_FUR,5,FUR,furniture,11,1,11,true,false,digital wallet,online
+TXN_6615544,CUST_07,2024-09-01,Item_5_FUR,5,FUR,furniture,11,1,11,true,false,digital wallet,online
+TXN_4118770,CUST_20,2023-04-05,Item_5_FUR,5,FUR,furniture,11,1,11,true,false,cash,in-store
+TXN_3975199,CUST_10,2023-03-29,Item_5_FUR,5,FUR,furniture,11,1,11,true,false,digital wallet,in-store
+TXN_4574595,CUST_11,2022-03-02,Item_5_FUR,5,FUR,furniture,11,1,11,true,false,digital wallet,online
+TXN_2864845,CUST_16,2024-07-01,Item_5_FUR,5,FUR,furniture,11,1,11,true,true,digital wallet,online
+TXN_8983531,CUST_16,2023-03-09,Item_5_FUR,5,FUR,furniture,11,1,11,true,true,credit card,in-store
+TXN_7205141,CUST_04,2022-05-29,Item_5_MILK,5,MILK,milk products,11,1,11,true,false,cash,in-store
+TXN_8514175,CUST_10,2024-12-28,Item_5_PAT,5,PAT,patisserie,11,1,11,true,true,digital wallet,in-store
+TXN_2221764,CUST_20,2023-11-17,Item_5_PAT,5,PAT,patisserie,11,1,11,true,true,credit card,online
+TXN_4457834,CUST_10,2024-02-06,Item_6_BEV,6,BEV,beverages,12.5,1,12.5,true,false,credit card,in-store
+TXN_5942238,CUST_12,2023-05-01,Item_6_BEV,6,BEV,beverages,12.5,1,12.5,true,true,cash,online
+TXN_2952993,CUST_08,2024-11-20,Item_6_BEV,6,BEV,beverages,12.5,1,12.5,true,true,credit card,in-store
+TXN_5229606,CUST_10,2022-05-29,Item_6_BUT,6,BUT,butchers,12.5,1,12.5,true,true,cash,in-store
+TXN_7140517,CUST_24,2022-07-11,Item_6_BUT,6,BUT,butchers,12.5,1,12.5,true,false,cash,in-store
+TXN_8169288,CUST_20,2024-10-11,Item_6_BUT,6,BUT,butchers,12.5,1,12.5,true,false,credit card,online
+TXN_8061941,CUST_11,2024-08-03,Item_6_BUT,6,BUT,butchers,12.5,1,12.5,true,false,digital wallet,online
+TXN_9269245,CUST_07,2024-12-15,Item_6_BUT,6,BUT,butchers,12.5,1,12.5,true,true,credit card,in-store
+TXN_4537208,CUST_03,2022-11-21,Item_6_BUT,6,BUT,butchers,12.5,1,12.5,true,false,digital wallet,in-store
+TXN_8316992,CUST_17,2023-04-19,Item_6_BUT,6,BUT,butchers,12.5,1,12.5,true,false,credit card,in-store
+TXN_1224321,CUST_05,2022-08-22,Item_6_CEA,6,CEA,computers and electric accessories,12.5,1,12.5,true,false,digital wallet,online
+TXN_9684703,CUST_15,2024-02-05,Item_6_CEA,6,CEA,computers and electric accessories,12.5,1,12.5,true,false,digital wallet,in-store
+TXN_2169979,CUST_13,2022-01-25,Item_6_CEA,6,CEA,computers and electric accessories,12.5,1,12.5,true,true,digital wallet,in-store
+TXN_6760018,CUST_12,2024-12-10,Item_6_EHE,6,EHE,electric household essentials,12.5,1,12.5,true,false,digital wallet,in-store
+TXN_1481272,CUST_24,2022-05-19,Item_6_EHE,6,EHE,electric household essentials,12.5,1,12.5,true,true,cash,online
+TXN_3572918,CUST_19,2022-02-16,Item_6_EHE,6,EHE,electric household essentials,12.5,1,12.5,true,true,cash,online
+TXN_1528585,CUST_15,2024-09-17,Item_6_EHE,6,EHE,electric household essentials,12.5,1,12.5,true,false,credit card,in-store
+TXN_8355918,CUST_25,2024-06-03,Item_6_EHE,6,EHE,electric household essentials,12.5,1,12.5,true,false,digital wallet,in-store
+TXN_2055464,CUST_08,2024-07-18,Item_6_EHE,6,EHE,electric household essentials,12.5,1,12.5,true,false,cash,online
+TXN_4524628,CUST_11,2023-08-06,Item_6_EHE,6,EHE,electric household essentials,12.5,1,12.5,true,true,credit card,online
+TXN_4920125,CUST_10,2023-03-14,Item_6_FOOD,6,FOOD,food,12.5,1,12.5,true,false,digital wallet,in-store
+TXN_6178045,CUST_06,2024-02-03,Item_6_FOOD,6,FOOD,food,12.5,1,12.5,true,false,credit card,online
+TXN_2854455,CUST_17,2024-08-02,Item_6_FOOD,6,FOOD,food,12.5,1,12.5,true,true,credit card,online
+TXN_5302343,CUST_04,2022-04-05,Item_6_FOOD,6,FOOD,food,12.5,1,12.5,true,true,digital wallet,online
+TXN_3325191,CUST_22,2023-09-20,Item_6_FUR,6,FUR,furniture,12.5,1,12.5,true,true,digital wallet,online
+TXN_5661146,CUST_22,2022-05-16,Item_6_FUR,6,FUR,furniture,12.5,1,12.5,true,false,credit card,online
+TXN_7198271,CUST_03,2023-06-24,Item_6_FUR,6,FUR,furniture,12.5,1,12.5,true,true,credit card,in-store
+TXN_2127584,CUST_02,2023-02-04,Item_6_FUR,6,FUR,furniture,12.5,1,12.5,true,false,cash,online
+TXN_9086462,CUST_10,2024-08-27,Item_6_FUR,6,FUR,furniture,12.5,1,12.5,true,false,digital wallet,online
+TXN_7306114,CUST_15,2022-05-04,Item_6_FUR,6,FUR,furniture,12.5,1,12.5,true,false,cash,online
+TXN_2844235,CUST_03,2024-11-06,Item_6_MILK,6,MILK,milk products,12.5,1,12.5,true,false,credit card,online
+TXN_4366672,CUST_05,2023-09-25,Item_6_MILK,6,MILK,milk products,12.5,1,12.5,true,false,digital wallet,in-store
+TXN_6049911,CUST_10,2022-09-13,Item_6_MILK,6,MILK,milk products,12.5,1,12.5,true,false,digital wallet,in-store
+TXN_5562705,CUST_02,2022-07-21,Item_6_MILK,6,MILK,milk products,12.5,1,12.5,true,true,cash,online
+TXN_8328068,CUST_16,2023-04-26,Item_6_MILK,6,MILK,milk products,12.5,1,12.5,true,false,digital wallet,in-store
+TXN_4488468,CUST_05,2023-05-15,Item_6_MILK,6,MILK,milk products,12.5,1,12.5,true,true,cash,in-store
+TXN_5841902,CUST_05,2023-07-10,Item_6_MILK,6,MILK,milk products,12.5,1,12.5,true,true,credit card,online
+TXN_2042782,CUST_24,2022-08-22,Item_6_MILK,6,MILK,milk products,12.5,1,12.5,true,false,digital wallet,in-store
+TXN_1941756,CUST_13,2023-06-29,Item_6_PAT,6,PAT,patisserie,12.5,1,12.5,true,true,digital wallet,in-store
+TXN_2767877,CUST_09,2024-08-01,Item_6_PAT,6,PAT,patisserie,12.5,1,12.5,true,false,cash,in-store
+TXN_3525754,CUST_06,2024-02-16,Item_7_BEV,7,BEV,beverages,14,1,14,true,true,credit card,in-store
+TXN_4242984,CUST_17,2022-08-13,Item_7_BEV,7,BEV,beverages,14,1,14,true,true,credit card,in-store
+TXN_1871813,CUST_10,2022-08-09,Item_7_BEV,7,BEV,beverages,14,1,14,true,false,cash,in-store
+TXN_4759566,CUST_03,2023-06-01,Item_7_BEV,7,BEV,beverages,14,1,14,true,false,cash,online
+TXN_9441394,CUST_21,2022-02-12,Item_7_BEV,7,BEV,beverages,14,1,14,true,true,digital wallet,online
+TXN_3504313,CUST_11,2023-11-07,Item_7_BEV,7,BEV,beverages,14,1,14,true,false,digital wallet,online
+TXN_4796001,CUST_01,2024-02-13,Item_7_BEV,7,BEV,beverages,14,1,14,true,false,cash,online
+TXN_9458229,CUST_17,2022-03-04,Item_7_BEV,7,BEV,beverages,14,1,14,true,false,cash,in-store
+TXN_5038677,CUST_23,2022-08-22,Item_7_BEV,7,BEV,beverages,14,1,14,true,false,digital wallet,in-store
+TXN_6610649,CUST_22,2024-06-17,Item_7_BEV,7,BEV,beverages,14,1,14,true,false,cash,online
+TXN_3053284,CUST_05,2024-05-13,Item_7_BUT,7,BUT,butchers,14,1,14,true,false,credit card,in-store
+TXN_8822985,CUST_18,2024-08-22,Item_7_BUT,7,BUT,butchers,14,1,14,true,false,digital wallet,online
+TXN_2466028,CUST_04,2022-11-29,Item_7_BUT,7,BUT,butchers,14,1,14,true,false,cash,online
+TXN_5687185,CUST_21,2022-02-05,Item_7_BUT,7,BUT,butchers,14,1,14,true,true,digital wallet,in-store
+TXN_8613508,CUST_08,2024-11-24,Item_7_BUT,7,BUT,butchers,14,1,14,true,true,cash,online
+TXN_9827001,CUST_15,2023-03-20,Item_7_BUT,7,BUT,butchers,14,1,14,true,false,credit card,online
+TXN_8265493,CUST_03,2022-10-06,Item_7_BUT,7,BUT,butchers,14,1,14,true,false,credit card,online
+TXN_5938028,CUST_18,2023-02-20,Item_7_CEA,7,CEA,computers and electric accessories,14,1,14,true,true,digital wallet,online
+TXN_1633301,CUST_02,2024-11-05,Item_7_CEA,7,CEA,computers and electric accessories,14,1,14,true,true,digital wallet,online
+TXN_3409638,CUST_22,2022-09-29,Item_7_CEA,7,CEA,computers and electric accessories,14,1,14,true,false,credit card,in-store
+TXN_6771805,CUST_07,2023-12-18,Item_7_EHE,7,EHE,electric household essentials,14,1,14,true,true,digital wallet,in-store
+TXN_1818008,CUST_19,2022-03-29,Item_7_EHE,7,EHE,electric household essentials,14,1,14,true,false,digital wallet,online
+TXN_1278874,CUST_24,2024-09-21,Item_7_FOOD,7,FOOD,food,14,1,14,true,false,cash,in-store
+TXN_8244728,CUST_08,2024-04-27,Item_7_FOOD,7,FOOD,food,14,1,14,true,false,credit card,in-store
+TXN_6283940,CUST_01,2022-09-21,Item_7_FOOD,7,FOOD,food,14,1,14,true,true,credit card,in-store
+TXN_5936373,CUST_24,2023-10-28,Item_7_FOOD,7,FOOD,food,14,1,14,true,false,digital wallet,in-store
+TXN_1053050,CUST_14,2024-11-24,Item_7_FOOD,7,FOOD,food,14,1,14,true,false,cash,online
+TXN_5086683,CUST_02,2024-10-13,Item_7_FUR,7,FUR,furniture,14,1,14,true,false,digital wallet,online
+TXN_6124315,CUST_15,2022-08-29,Item_7_FUR,7,FUR,furniture,14,1,14,true,true,digital wallet,online
+TXN_6457506,CUST_11,2023-04-15,Item_7_FUR,7,FUR,furniture,14,1,14,true,false,digital wallet,in-store
+TXN_6699706,CUST_23,2023-12-31,Item_7_FUR,7,FUR,furniture,14,1,14,true,false,digital wallet,online
+TXN_9477548,CUST_10,2022-04-14,Item_7_MILK,7,MILK,milk products,14,1,14,true,false,credit card,in-store
+TXN_9344795,CUST_12,2024-10-20,Item_7_MILK,7,MILK,milk products,14,1,14,true,true,cash,in-store
+TXN_7904450,CUST_02,2022-06-17,Item_7_MILK,7,MILK,milk products,14,1,14,true,false,credit card,online
+TXN_1038808,CUST_02,2024-02-29,Item_7_MILK,7,MILK,milk products,14,1,14,true,true,digital wallet,in-store
+TXN_8586265,CUST_14,2023-03-03,Item_7_MILK,7,MILK,milk products,14,1,14,true,true,digital wallet,in-store
+TXN_5233566,CUST_02,2024-09-23,Item_7_MILK,7,MILK,milk products,14,1,14,true,false,digital wallet,online
+TXN_5799395,CUST_18,2022-04-22,Item_7_MILK,7,MILK,milk products,14,1,14,true,true,cash,online
+TXN_8286837,CUST_15,2023-12-19,Item_7_MILK,7,MILK,milk products,14,1,14,true,false,credit card,in-store

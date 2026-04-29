@@ -1,0 +1,32 @@
+CREATE OR REPLACE TABLE `prueba-corta-3-494719.data_set_prueba.limpia` AS
+SELECT DISTINCT
+  TRIM(`Transaction ID`)                                AS `Transaction ID`,
+  TRIM(`Customer ID`)                                   AS `Customer ID`,
+  `Transaction Date`                                    AS `Transaction Date`,
+  COALESCE(TRIM(`Item`), 'Unknown')                     AS `Item`,
+  REGEXP_EXTRACT(`Item`, r'Item_(\d+)')                 AS `Item ID`,
+  REGEXP_EXTRACT(`Item`, r'_([^_]+)$')                  AS `Item Code`,
+  LOWER(TRIM(Category))                                 AS `Category`,
+  `Price Per Unit`                                      AS `Price Per Unit`,
+  CAST(COALESCE(Quantity, 1) AS INT64)                  AS `Quantity`,
+  COALESCE(
+    `Total Spent`,
+    `Price Per Unit` * CAST(COALESCE(Quantity, 1) AS INT64)
+  )                                                     AS `Total Spent`,
+  ABS(`Total Spent` - (`Price Per Unit` * CAST(COALESCE(Quantity, 1) AS INT64))) <= 0.01
+                                                        AS `Total Valid`,
+  COALESCE(`Discount Applied`, FALSE)                   AS `Discount Applied`,
+  LOWER(TRIM(`Payment Method`))                         AS `Payment Method`,
+  LOWER(TRIM(Location))                                 AS `Location`
+
+FROM `prueba-corta-3-494719.data_set_prueba.sucia`
+WHERE
+  `Transaction ID`     IS NOT NULL
+  AND `Customer ID`    IS NOT NULL
+  AND `Transaction Date` IS NOT NULL
+  AND Category         IS NOT NULL
+  AND `Payment Method` IS NOT NULL
+  AND Location         IS NOT NULL
+  AND `Price Per Unit` >= 0
+  AND COALESCE(CAST(Quantity AS INT64), 1) > 0
+  AND `Total Spent`    >= 0;
